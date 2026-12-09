@@ -54,7 +54,7 @@ Name: "beekeeper" (Allen, 2026-12-09), renamed from the working name "fieldglass
 
 Bugs are fixed during the first live run, Shanghai CNSHQ3/4, Dec 12–13, not held back before it. Known items to work on there:
 
-1. Tracks-derived LEAVE/PARK: 71–82 % agreement with FTCScout over 282 matches; parks are mostly missed (`docs/measurements/2026-12-09-leave-park-282.md`). Start with 3 random TELEOP PARK disagreements by eye. Until fixed, FTCScout's values are the output.
+1. Tracks-derived LEAVE/PARK (71–82 % agreement with FTCScout over 282 matches, `docs/measurements/2026-12-09-leave-park-282.md`) is **not a bug to fix now** (Allen, 2026-12-09): PARK is judged on the robot's chassis in the zone, and the tracks have one floor point per robot, so they cannot match until the chassis outline is measured. FTCScout's values stay the output.
 2. Early-match live delay (about 11 s in 0–20 s, 2–5 s in 20–40 s) while the registration is pending.
 3. Match start method `auto_end` instead of `leave_2:30` in smoke runs 3 and 4 (cause not checked).
-4. Stats dataset release waits for item 1.
+4. Stats dataset release: open (Allen). If released, the LEAVE/PARK columns are FTCScout's, and the tracks' values are labelled as point-based.

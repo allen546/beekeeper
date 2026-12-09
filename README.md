@@ -96,14 +96,14 @@ Every number below comes from a file in [docs/measurements/](docs/measurements/)
 - **Live tracking delay** (windowed solve, one golden match, CNHAQ1-Q007): from 40 s on, median 2.15 s and p95 3.22 s after the frame reaches the receiver; it does not grow over the match. Full live system on CNHAQ1-Q010 (both ends on one Mac): median 1.79 s, p95 2.88 s from 40 s on.
 - **Live identity** (same golden match): from 40 s on, at least 99.9 % of team-labelled live positions per 20 s bin name the same robot as the final tracks.
 - **Final result time:** final stats about 140–150 s after match end (one match).
-- **LEAVE and PARK from tracks are not reliable yet.** Over 282 tracked matches (13 venues, tracker before the Dec 8 freeze), the tracks agree with the FTCScout referee entries in 77 % of robot-matches for LEAVE, 82 % for AUTO PARK and 71 % for TELEOP PARK (892 robot-matches compared). Most TELEOP PARK errors are parks the tracks miss (247 of 257). beekeeper therefore reports FTCScout's values when they exist and shows the disagreement. On the golden match all 12 agreed, so one match was not enough to see this.
+- **LEAVE and PARK from tracks do not match the referees, as expected.** Over 282 tracked matches (13 venues, tracker before the Dec 8 freeze), the tracks agree with the FTCScout referee entries in 77 % of robot-matches for LEAVE, 82 % for AUTO PARK and 71 % for TELEOP PARK (892 robot-matches compared). Most TELEOP PARK errors are parks the tracks miss (247 of 257). Referees judge PARK on the robot's chassis; the tracker has one floor point per robot, not the chassis outline. beekeeper therefore reports FTCScout's values when they exist and shows the disagreement. On the golden match all 12 agreed, so one match was not enough to see this.
 
 ## Limits
 
 - Field views and overlay layouts are data per venue. A new venue needs one marked field view.
 - Live identity comes from the robot signs. It appears some seconds into a match, and before that robots are labelled by their start positions.
 - The first 20–40 s of a match have a longer live delay (about 11 s, then 2–5 s), while the tracker waits for the field registration.
-- Tracks-derived LEAVE and PARK disagree with the referees in about 1 of 4 cases (above).
+- Tracks-derived LEAVE and PARK use one point per robot, not its chassis, and disagree with the referees in about 1 of 4 cases (above).
 
 ## Licence
 
