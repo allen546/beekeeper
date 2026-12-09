@@ -1,0 +1,73 @@
+{
+  "_source": {
+    "manual": "docs/manual/BIOBUZZ_Competition_Manual_TU11.pdf",
+    "sections": ["9.3 (p.65-66, Fig 9-2..9-3)", "9.6 (p.69-72, Fig 9-8..9-11)", "10.3.1 (p.83)", "10.5 (p.86-91, Table 10-2)"],
+    "coordinate_frame": "Field inches, origin at field center, +X toward Blue alliance area (right in standard audience view), +Y away from audience (far wall), +Z up from tiles. If a venue camera has Blue on the left, flip X sign via alliance_left.",
+    "verified_on": "tests/data/field/CNSHQ1_Q003.png via ftc_stats.field.register.register_plate (2026-11-30)"
+  },
+  "field": {
+    "half_in": 72.0,
+    "tile_in": 24.0
+  },
+  "hive": {
+    "frame_width_x_in": 49.46,
+    "frame_depth_y_in": 38.95,
+    "pivot_z_in": 43.95,
+    "crossbar_top_z_in": 41.1,
+    "crossbar_near_y_in": -0.75,
+    "crossbar_top_note": "read by eye off manual Fig 9-10 (p.71), 2.8 in below the pivot axis, about +-0.2 in; near_y = front face of the beam, assumed (beam depth 1-2 in, not in the manual; 0.5 in of it is about 0.2 in of height); the pivot axis itself is the rod between the ears (p.69)",
+    "center_to_center_x_in": 25.5,
+    "red_center_x_in": -12.75,
+    "blue_center_x_in": 12.75,
+    "cell_width_x_in": 20.0,
+    "cell_depth_y_in": 12.04,
+    "cell_gap_y_in": 18.84,
+    "hive_flat_length_y_in": 42.91,
+    "cell_opening_height_in": 14.0,
+    "cell_opening_rect_height_in": 7.61,
+    "tilt_deg": 30.0,
+    "bottom_z_in": 30.6,
+    "opening_bottom_z_in": 53.5,
+    "opening_top_z_in": 65.6,
+    "envelope_y_half_in": 19.5,
+    "entry_z_range_in": [53.5, 68.0],
+    "pre_staged_nectar_per_hive": 3
+  },
+  "zones": {
+    "loading_zone_red": {
+      "x_in": [-72.0, -61.0],
+      "y_in": [24.5, 47.5],
+      "note": "23 in wide x 11 in deep along left wall (tile row +24..+48). Used for AUTO/TELEOP PARK (at least partially inside)."
+    },
+    "loading_zone_blue": {
+      "x_in": [61.0, 72.0],
+      "y_in": [-47.5, -24.5],
+      "note": "23 in wide x 11 in deep along right wall (tile row -48..-24). Used for AUTO/TELEOP PARK."
+    },
+    "garden_red": {
+      "x_in": [-72.0, -49.0],
+      "y_in": [-72.0, -70.0]
+    },
+    "garden_blue": {
+      "x_in": [49.0, 72.0],
+      "y_in": [70.0, 72.0]
+    }
+  },
+  "scoring_points": {
+    "leave_auto": 3,
+    "park_auto": 5,
+    "park_teleop": 5,
+    "hive_tip": 20,
+    "cell_remaining_element": 2,
+    "flower_bottom_nectar_bonus": 5,
+    "flower_element": 2,
+    "garden_element": 1
+  },
+  "hive_tip_rp": {"thresholds": [4, 7], "rp_per_threshold": 1, "note": "One RP at 4 HIVE TIPs and one more at 7; 8+ TIPs give no extra RP.", "source": "Allen, 2026-12-02 (conversation)"},
+  "overlay_tip_counter": {"suffix_by_count": {"0-3": "/4", "4-6": "/7", "7+": "check mark, '2' badge on the hive icon"}, "capped": false, "source": "Seen 2026-12-02 on 24 store frames from 8 events (stage1/tip_counter.py docstring); CNSHQ2-Q011 shows 7, 9, 10 (tests/data/cnshq2_q011_bar_end.png)"},
+  "elements": {
+    "pollen_diameter_in": 2.8,
+    "nectar_diameter_in": 3.6,
+    "nectar_relative_weight_est": 1.7
+  }
+}

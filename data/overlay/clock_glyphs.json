@@ -1,0 +1,35 @@
+{
+ "train_events": [
+  "AUWAQ",
+  "CNSHQ1"
+ ],
+ "counts": {
+  "digits": {
+   "0": 51,
+   "1": 11,
+   "2": 22,
+   "3": 6,
+   "4": 4,
+   "5": 10,
+   "6": 4,
+   "7": 4,
+   "8": 5,
+   "9": 3
+  },
+  "icons": {
+   "robot": 13,
+   "hand": 16,
+   "gamepad": 9
+  },
+  "skipped_train": []
+ },
+ "test": {
+  "heldout/bar": "32/32",
+  "heldout/clock": "32/32",
+  "heldout/non_match_bar": "4/4",
+  "train/bar": "40/40",
+  "train/clock": "40/40",
+  "train/non_match_bar": "2/2"
+ },
+ "errors": []
+}

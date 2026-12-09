@@ -1,0 +1,131 @@
+# Frozen parts
+
+Frozen copy of the lab tracker. Lab repo `~/Desktop/ftc-robot-stats`, commit `78d2c0a`. Allen, 2026-12-08: "freeze the weights and the tracker".
+
+Why frozen: the lab results (tracks, stats, the paper numbers) come from exactly this code, these weights and these package versions. A live tracker that changes it cannot be compared with them. The batch tracker `src/beekeeper/batch.py` (lab `scripts/run_match.py`) is the reference; the live tracker calls the same functions. A change here needs Allen's go and a new freeze commit that updates this file.
+
+`tests/test_frozen.py` recomputes every hash below and fails on any change, on any missing file and on any extra file in `src/ftc_stats/` or `data/`.
+
+Weights are in `models/` (not in git); their hashes are in `models/SHA256SUMS`. `work/weights/yolo11n.pt` is a gitignored copy: the frozen `track/people.py` reads that path.
+
+## Source files (src/ftc_stats)
+
+```
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  src/ftc_stats/__init__.py
+bb5e04d8ff7b8370ff086a1af0b1cd8faaac371e5c7feeed1d86dc78e9626345  src/ftc_stats/clip_reader.py
+6402598c7db681fa6f274b1fee5809817e2b4c5208722e49ed2dd7934ee16f43  src/ftc_stats/events/__init__.py
+08053135d00e115fe3c34d6082be91f217d1502e683e65f64d88109737cfea66  src/ftc_stats/events/detect_events.py
+7c34e31a258f29a2e8268ec48bac6312a50d6078fe61e0327bf4b032703cfed0  src/ftc_stats/field/__init__.py
+541997ad60f0c85d0bd1cdace79bfaa50ede4e1066396088de63f0a30a4dc049  src/ftc_stats/field/camera.py
+79ecf2673315610c5337ae041d1c400b24893398a748dd2568effcce4553f050  src/ftc_stats/field/edges.py
+da549587d0175f2a8e3a18a628781a7ff2856b3246507e41a528139edf58ef32  src/ftc_stats/field/fit_marks.py
+716df231d18b0234e21127a49107bc6372b2f5d49d4b53807f1574ef937778cf  src/ftc_stats/field/geometry.py
+778e1155fb85f4613e91886c8a68594bdfa8a622a3a7f0e74f2b8269211824ac  src/ftc_stats/field/lens.py
+5ed8bc6a062947834cb26496b7555c47b52fa198277af234d969f51360ee923d  src/ftc_stats/field/marked.py
+423361cfae820e401ea1e458c9d7c5b860fc0e9ee7b512cbe3fffcc33e3ac4e6  src/ftc_stats/field/params.py
+e4c15513925906662e9d2f8349afc5115e20e8f9d3eb42d3fa0f33c550c18a15  src/ftc_stats/field/plate.py
+2a549aa59875f7aab0c925cbdbe5adb791d1b9457d2ccd6dd226448b0f0f6eb9  src/ftc_stats/field/project_game.py
+25b422180ac864fba021cfa70032b18f3c6242ed47a4ae58272e5b4e658a67db  src/ftc_stats/field/refine.py
+8bdaaedb48dcf78c3633f03c8877916e8f20e85585b66937be875e2e71dbf8ce  src/ftc_stats/field/register.py
+4c8c2d5efca140945f27d6f44badfd5c4be653a4a829822b7745a687dc0ca76e  src/ftc_stats/field/render.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  src/ftc_stats/stage1/__init__.py
+6b39474f3c67269708cd18862c5e0df78cdd2b2b998eaf1188f3386c6b4c7f80  src/ftc_stats/stage1/candidates.py
+eef36848df1f3e8779ee57c07936d82049189b714da3719924117672529154c9  src/ftc_stats/stage1/clock.py
+0338bc2bb25d8ee0fdd2a81c884ddf2aecba49d62699a287194a6e3a01d0eed6  src/ftc_stats/stage1/header.py
+fdc084cd8e1ce66ae752d224b82da111f39ecd0a94ff39cd3604549df77df349  src/ftc_stats/stage1/identify.py
+c128235e42cd0355639f39d6ded18f43938bd8da7caf3c36e87e80ed78e0d403  src/ftc_stats/stage1/locate.py
+044a2803bcc0509055199de0bb148020607fb91495379fc2bac50d430460befd  src/ftc_stats/stage1/overlay_id.py
+3035c3f4da59e5226ac8c7d237942701fc310b8de58b91a9a2d736ec321f94a4  src/ftc_stats/stage1/scan.py
+f0afcc794c04acdbef2d534ce55c6f2bfe018ef0fa9384d3400aa4824a072194  src/ftc_stats/stage1/tip_counter.py
+62b74820041c1b89b4a37bb772646ea9e9fb2b2562677a8da214b9200b7ab922  src/ftc_stats/stage1/verify.py
+e2a6af57868c1b6792be8cbb6828fa3ce44435ad5cedc16612ba188c23734aa2  src/ftc_stats/stage1/video.py
+614a97da15ddf4462f031df30950ea488f4b2742da3e61ce1703b13646dfcc67  src/ftc_stats/stats/__init__.py
+9f5073360451f14a891aa783a753a14afa9a239c7dfc7e8f5ef007f33d92cedb  src/ftc_stats/stats/analytics.py
+b2947e6edea3dd0c60f38662a68198b3127633731b13e65c77415da75835f86d  src/ftc_stats/stats/metrics.py
+f2e07b663f3ac936540999f8b574b2247c7bda8ff44665fc4f9ac7f122a1476d  src/ftc_stats/track/__init__.py
+f4cc3a675efd2254a1b1ddc352f8511fa6b373b16163a14df8dd0e265e10f51c  src/ftc_stats/track/detect.py
+6027d3b1ed19d3d63cb56763ab91ab0354e87d83b1b074cb71bbcadcc52fa1fd  src/ftc_stats/track/eval.py
+5837a787b17f622aade282128b33f9f5bda65e19176e0a198fca7cb614f88ccd  src/ftc_stats/track/hidden.py
+daf472d1108893beb6735e8846c725bd657ba36827c82197f19cb7df52973e97  src/ftc_stats/track/occluder.py
+6000cc36f251a9b3c30ecfa0af44ebb4fe73d84f2f69bea6c7cc5957f82b4247  src/ftc_stats/track/people.py
+d6f1b26778de2e1bc4ed3fbbdcaedbb06ea3842645c5a268a33267a966290f03  src/ftc_stats/track/signs.py
+cb1d6e6e7be74170defc178054c9e6144747ce3c9f22c134ed97f4cefbe27933  src/ftc_stats/track/solve.py
+cb549d6834239ccf0a19add1df176bebe0c9bcb7151cf30086e65008236dfbd4  src/ftc_stats/track/viz2d.py
+```
+
+## Data files (copied as is from the lab repo)
+
+`data/splits.json` is read by the copied tests (`tests/stage1/test_splits.py`), not by the tracker.
+
+```
+76de9d3bcefb87bc1785b9b5419da2c45e0269c937435d0550c558d58fef6880  data/field/alliance_left.json
+6c724bef5541aaaca6df3f31be7d8efaabc9646b6d65b1272a31da139488bf18  data/field/game_3d.json
+ae26f97422912cd6fd476bda9ef5ec399183ca9d2bc9ff883199fe874d307554  data/field/params.json
+86c255afa8d948c3fb12933eadc99689ba7ea76b14ccbdf14b6e4b44ab8e1827  data/field/ref_plates/AUWAQ_2026-11-15_main.png
+6bd8a8f43c346d057771e713cef7e5ecac9a57439c359cdf8ee0d4319435e8c0  data/field/ref_plates/AUWAQ_2026-11-15_main_check.jpg
+93b4c537cc8874df98dcf4a32b8b12166c1e6025b5bd12a7d8d35d863ede013b  data/field/ref_plates/CAONNYQ_2026-11-21_main.png
+7366e07d8c2e5f4f970da30d47e59f59e0632a6084772aafd1b0f088e10f67fb  data/field/ref_plates/CAONNYQ_2026-11-21_main_check.jpg
+6eb38a343df8a6c0888b7ecc92ce4d69ad331685b6a1a016cbf603f376d623ea  data/field/ref_plates/CNHAQ1_2026-11-28_view1.png
+52105b86bb4986f275a25862f52169d8c77460455b7cd72a86877b2fe1495e8b  data/field/ref_plates/CNHAQ1_2026-11-28_view1_check.jpg
+a9528ac2b398453258b0b7e017909fd461afb50f943978701599af355f9c8de0  data/field/ref_plates/CNHAQ1_2026-11-28_view2.png
+3531a5388204d84571a99444ead1a5b5fd41ec50c9f9215e4afb874f34ef58b5  data/field/ref_plates/CNHAQ1_2026-11-28_view2_check.jpg
+fc798af7ed680d7595a8c9918b39785d7017873f62354380cf287b02be1d9c26  data/field/ref_plates/CNHAQ2_2026-11-29_view1.png
+d17a0b8304aa57809f4d585b784b6fc348ea91a71e2a81f7ad96b4384cfc7ca6  data/field/ref_plates/CNHAQ2_2026-11-29_view1_check.jpg
+b7a160516d4a75cacfee1fe2ed1a6c0d300a23fc5d57a8cbb5db09cab0cd2c1e  data/field/ref_plates/CNHAQ2_2026-11-29_view2.png
+c3dc069e107a598f790c8a410e17fd00cc85ba13ba241c654d252759e661ebbf  data/field/ref_plates/CNHAQ2_2026-11-29_view2_check.jpg
+8a894b3cd33224f5878900324bb9b2a2432552dac33944228d15e69f47115368  data/field/ref_plates/CNSHQ1_2026-11-14_fieldA.png
+833ab403c73fb0200cf4cd5eaf275a224bfceb8ed3c600ee51f1c55335a394f2  data/field/ref_plates/CNSHQ1_2026-11-14_fieldA_check.jpg
+0651b0c2a3af78e3ad0aabbf2472eb49a8282d04d5e7c682ad362f1b8194e4d7  data/field/ref_plates/CNSHQ1_2026-11-14_fieldB.png
+4ceb4933fb93e69c5c0534bdad6f295f516c7ce955feb2d314673e12832f0d96  data/field/ref_plates/CNSHQ1_2026-11-14_fieldB_check.jpg
+8a894b3cd33224f5878900324bb9b2a2432552dac33944228d15e69f47115368  data/field/ref_plates/CNSHQ1_Q007.png
+0651b0c2a3af78e3ad0aabbf2472eb49a8282d04d5e7c682ad362f1b8194e4d7  data/field/ref_plates/CNSHQ1_Q008.png
+d68d1fee44bd3f0b479ccf42fd1645184f31baad0873886267ae748e45853d90  data/field/ref_plates/CNSHQ2_2026-11-15_fieldA.png
+131746a74af28dce8b9e71b0915d39b7cbe9ef4cbc93d4d7a7f8587b2926a6b4  data/field/ref_plates/CNSHQ2_2026-11-15_fieldA_check.jpg
+28bdff5236d086485e7571b570581456997949b8b2d034358b29d54d713db606  data/field/ref_plates/CNSHQ2_2026-11-15_fieldB.png
+afe02846a2d73548e3f6454cb736a97785ea8606648bdd48bc7c52ff898a7831  data/field/ref_plates/CNSHQ2_2026-11-15_fieldB_check.jpg
+28bdff5236d086485e7571b570581456997949b8b2d034358b29d54d713db606  data/field/ref_plates/CNSHQ2_Q012.png
+d68d1fee44bd3f0b479ccf42fd1645184f31baad0873886267ae748e45853d90  data/field/ref_plates/CNSHQ2_Q023.png
+72aee7e05d71d2b01674d199438613ddc3106800d6458425803a9529faae6f42  data/field/ref_plates/USCALAESS2_2026-11-07_main.png
+87ce9aaaca0df1f3da4fdda73ce253d7b73fc8daca125c2f5c3326bda337d554  data/field/ref_plates/USCALAESS2_2026-11-07_main_check.jpg
+3c611b1f0dd7bb855160529906b09e8f9e8573380a71ff7933dc95a9efda095c  data/field/ref_plates/USCALAESS3_2026-11-21_main.png
+49564744b5aa3c8af59bf98543456b698c9ff0af2c7166ddd01a4b2ea114ec93  data/field/ref_plates/USCALAESS3_2026-11-21_main_check.jpg
+a7f69c2532cdfca44fa0603f97b159c820ca75846596fa7f29d6c323e1311326  data/field/ref_plates/USIAMILKM1_2026-11-21_main.png
+e52c1220ddb821344147cf89a48cb6702d60761a58090eca0aaeb5df0ed51db1  data/field/ref_plates/USIAMILKM1_2026-11-21_main_check.jpg
+a12b8ba164d9a055c8a8412e0208abf08816cdfdb1d2e3ed7283109b6473c761  data/field/ref_plates/USMIBEQ_2026-11-07_main.png
+6a2210006f79f50b0bdf452bfbe1dee0ef148018f2505a97a4f7f1986818671e  data/field/ref_plates/USMIBEQ_2026-11-07_main_check.jpg
+a439e61943dc3ebf9ec0821f349e0fcda3f23c26d5ad2b08c6735c06d6d36be9  data/field/ref_plates/USMITEQ_2026-11-21_view1.png
+66e1ffce20e52f0c8b6819d805dba72c4ea61a93272ee3870c3fe59976560c0f  data/field/ref_plates/USMITEQ_2026-11-21_view1_check.jpg
+56ee56d16012989f53717824db28db30d517abc54883cfbaf08e25b4b77271bf  data/field/ref_plates/USMIWMM1_2026-11-06_main.png
+de8ff3ed23e35909eed3b4941258af568e186888129a476c42247a13e23938d0  data/field/ref_plates/USMIWMM1_2026-11-06_main_check.jpg
+1385931519a2e213d4b0b985ae0e9b9fd84f0a67f724461b2d22e6d7681549b3  data/field/ref_plates/USMIWMM2_2026-11-07_main.png
+456c8e61aac60226a5aab5558274a1bcaf0e9f544d2277807491b3e290c31f8e  data/field/ref_plates/USMIWMM2_2026-11-07_main_check.jpg
+cbde7d30073cb7a00b1e4c27558f71470260b12c61594cd35b3e2cea69fd4fcb  data/field/ref_plates/USMOKSSWM2_2026-11-21_main.png
+7b8344bfddbda91a378435a78133b1911123673c7fea6eb3a14baf20ec9de562  data/field/ref_plates/USMOKSSWM2_2026-11-21_main_check.jpg
+220c6f7135d29b16101f349a00ad9be6168c4a0c0fd8fae0ce3a0982f0e172f5  data/field/ref_plates/USOREUN_2026-10-31_main.png
+8082f45aa9d640f3ff0993527fc944d229ce43e6414af66e71d8747383ef8707  data/field/ref_plates/USOREUN_2026-10-31_main_check.jpg
+153a390c408a3faf1a3ad8a6ac628c0d27ecd0f31b291d799f54244a82ae6f43  data/field/ref_plates/USRINKS_2026-11-21_main.png
+561d204177759fd422e770d6b952df76552d85d914c3a6c54262570a2b1e136e  data/field/ref_plates/USRINKS_2026-11-21_main_check.jpg
+997f98b510bbce81e1c0850b957e1fcb7c3dea2c9e9b2d85c937008ba9282905  data/field/ref_plates/USWABAM1_2026-10-31_main.png
+648234da0b286d24347451ae33db0bd6fec12530f0059d779fcd7c051ca7aa95  data/field/ref_plates/USWABAM1_2026-10-31_main_check.jpg
+a4cfa34f0deab4925bd2d60198dd910386fb6b3513653533790edd4441872e2a  data/field/ref_plates/USWABAM2_2026-11-21_main.png
+7021626bffb50650816b43213d2d413a87d4f63e751bf7c241de351ada32e42f  data/field/ref_plates/USWABAM2_2026-11-21_main_check.jpg
+9fd4991d186e19bc14235ccd909e2b5761588769c86ceebc55ad023d5a3ed412  data/field/ref_plates/USWABON1_2026-10-17_main.png
+47f018f590265649266146313838a3228fa9e98aaf855b444fc3b9a69adac1ba  data/field/ref_plates/USWABON1_2026-10-17_main_check.jpg
+55f4319da7610ec5d9b12aaaf249370e8aba4c3111d6019fbab40634553897c1  data/field/ref_plates/USWIR30H_unknown_main.png
+55939538b6e61d368e200240077c667c020d28d38c8e077b387bfb25e9dab6e6  data/field/ref_plates/USWIR30H_unknown_main_check.jpg
+e994a515554a3eff57112bf5d95a4a87d0fced3eb832a8a9a72e36eb39cdb9f9  data/field/refs.json
+d90047f1bfd1dfd1dcc1bc4f6bda0a8954dcfd7b5fee7047c15f763f33b9cd0f  data/overlay/clock_glyphs.json
+2b87a2a9cbc0547b4e6a56dcc52255854c66a7f915048a3813d2481fe0f77e20  data/overlay/clock_glyphs.npz
+407da71b40ea10486f481cae77a928eecd63b25ed0ba6bc4a4e4735f19baf2ac  data/overlay/header_glyphs.json
+83d9c35fd91260d09ed5f2a3eb5e5375a4d0d4910be3b5c267630f928de9b34b  data/overlay/header_glyphs.npz
+0ac638f9f54113f93af9abdb98731cc2d5684da5a4f1dd96ee2cf78955eada5d  data/overlay/labels.json
+e97f5c194e30da684df2ee6949ee75d742f416bd0663c96e0c85a5405ab47d2b  data/splits.json
+```
+
+## Tool script (lab `scripts/field/mark_ref.py`)
+
+Not part of the tracker. Copied only because 12 copied tests in `tests/field/test_marked.py` and `tests/field/test_tape.py` run it against the frozen `field/marked.py`. Added to the module list after the import check found no need for it in the tracker itself.
+
+```
+13787ffc2679d9cc413f4446affb1e64d1a2ba12449ae386c0b07833d1fd2ff4  scripts/field/mark_ref.py
+```

@@ -1,0 +1,125 @@
+{
+ "_source": "Archive outputs of the final registration (branch field-rail commit 14eaa0e, merged into rewrite 82a12cc): Pi /mnt/pi-data/ftcscout-field/scratch/field_rail3/<day>/<clip>.json, copied with scp 2026-11-30; keys kept: model, H, line_rms_px, ok. Ref plates (CNSHQ1_Q007, CNSHQ2_Q012) are in data/field/ref_plates; non-ref plates (CNSHQ1_Q003, CNSHQ2_Q006) are tests/data/field/*.png, from Pi scratch/field_v1/plates/<day>/ (archive make_plate output, fps 0.4).",
+ "cases": [
+  {
+   "clip": "CNSHQ1_Q007",
+   "day": "2026-11-14",
+   "kind": "reference",
+   "archive_file": "field_rail3/2026-11-14/CNSHQ1_Q007.json",
+   "ok": true,
+   "model": "hybrid",
+   "H": [
+    [
+     -0.21270344378180833,
+     -0.025184626076954094,
+     149.6108139849129
+    ],
+    [
+     0.004504271022174444,
+     0.596875142994029,
+     -299.4570175467304
+    ],
+    [
+     -8.971616651348795e-05,
+     -0.003839137409925655,
+     1.0
+    ]
+   ],
+   "line_rms_px": {
+    "far": 0.31,
+    "left": 0.518,
+    "right": 0.452
+   }
+  },
+  {
+   "clip": "CNSHQ2_Q012",
+   "day": "2026-11-15",
+   "kind": "reference",
+   "archive_file": "field_rail3/2026-11-15/CNSHQ2_Q012.json",
+   "ok": true,
+   "model": "hybrid",
+   "H": [
+    [
+     -0.23196046036494458,
+     -0.028905529389298145,
+     159.7154925770012
+    ],
+    [
+     -0.017065855209348255,
+     0.6201110358376298,
+     -303.9214648293325
+    ],
+    [
+     0.00016415626312795637,
+     -0.004306193797170895,
+     1.0
+    ]
+   ],
+   "line_rms_px": {
+    "far": 0.632,
+    "left": 0.472,
+    "right": 0.498
+   }
+  },
+  {
+   "clip": "CNSHQ1_Q003",
+   "day": "2026-11-14",
+   "kind": "non-reference",
+   "archive_file": "field_rail3/2026-11-14/CNSHQ1_Q003.json",
+   "ok": true,
+   "model": "hybrid",
+   "H": [
+    [
+     -0.2154458576497535,
+     -0.023054703857453437,
+     150.92170327063357
+    ],
+    [
+     0.004761805532495974,
+     0.6045276016575503,
+     -303.1899617415024
+    ],
+    [
+     -8.251847151975397e-05,
+     -0.0038810255492620375,
+     1.0
+    ]
+   ],
+   "line_rms_px": {
+    "far": 0.417,
+    "left": 0.439,
+    "right": 0.518
+   }
+  },
+  {
+   "clip": "CNSHQ2_Q006",
+   "day": "2026-11-15",
+   "kind": "non-reference",
+   "archive_file": "field_rail3/2026-11-15/CNSHQ2_Q006.json",
+   "ok": true,
+   "model": "hybrid",
+   "H": [
+    [
+     -0.23562381253432013,
+     -0.01627464474326318,
+     155.72015767560194
+    ],
+    [
+     -0.013873560622934083,
+     0.634394574442243,
+     -311.15564581618776
+    ],
+    [
+     0.00018789651252304365,
+     -0.004368180061661345,
+     1.0
+    ]
+   ],
+   "line_rms_px": {
+    "far": 0.301,
+    "left": 0.483,
+    "right": 0.572
+   }
+  }
+ ]
+}

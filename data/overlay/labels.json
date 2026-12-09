@@ -1,0 +1,619 @@
+{
+ "note": "Clock states read by Claude from the measurement strips/sheets named in 'source' (not checked by a person). Times are source PTS; samples are taken 0.5 s after a change.",
+ "clock": [
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2124.822,
+   "clock": "2:04",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2125.822,
+   "clock": "2:03",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2126.822,
+   "clock": "2:02",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2127.822,
+   "clock": "2:01",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2128.822,
+   "clock": "0:08",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2129.822,
+   "clock": "0:07",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2130.822,
+   "clock": "0:06",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2131.822,
+   "clock": "0:05",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2132.822,
+   "clock": "0:04",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2133.822,
+   "clock": "0:03",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2134.822,
+   "clock": "0:02",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2135.822,
+   "clock": "0:01",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2136.822,
+   "clock": "2:00",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2137.822,
+   "clock": "1:59",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2138.822,
+   "clock": "1:58",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2139.822,
+   "clock": "1:57",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/cnshq1_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7413.767,
+   "clock": "2:06",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7414.767,
+   "clock": "2:05",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7415.767,
+   "clock": "2:04",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7416.767,
+   "clock": "2:03",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7417.767,
+   "clock": "2:02",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7418.767,
+   "clock": "2:01",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7419.767,
+   "clock": "0:08",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7420.767,
+   "clock": "0:07",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7421.767,
+   "clock": "0:06",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7422.767,
+   "clock": "0:05",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7423.767,
+   "clock": "0:04",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7424.767,
+   "clock": "0:03",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7425.767,
+   "clock": "0:02",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7426.767,
+   "clock": "0:01",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7427.767,
+   "clock": "2:00",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7428.767,
+   "clock": "1:59",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7429.767,
+   "clock": "1:58",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7430.767,
+   "clock": "1:57",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7431.767,
+   "clock": "1:56",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3837.433,
+   "clock": "2:04",
+   "icon": "robot",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3838.433,
+   "clock": "2:03",
+   "icon": "robot",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3839.433,
+   "clock": "2:02",
+   "icon": "robot",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3840.433,
+   "clock": "2:01",
+   "icon": "robot",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3841.433,
+   "clock": "0:08",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3842.433,
+   "clock": "0:07",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3843.433,
+   "clock": "0:06",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3844.433,
+   "clock": "0:05",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3845.433,
+   "clock": "0:04",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3846.433,
+   "clock": "0:03",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3847.433,
+   "clock": "0:02",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3848.433,
+   "clock": "0:01",
+   "icon": "hand",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3849.433,
+   "clock": "2:00",
+   "icon": "gamepad",
+   "layout": "bottom",
+   "source": "docs/measurements/clock/caonnyq_q5_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3958.167,
+   "clock": "2:06",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3959.167,
+   "clock": "2:05",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3960.167,
+   "clock": "2:04",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3961.167,
+   "clock": "2:03",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3962.167,
+   "clock": "2:02",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3963.167,
+   "clock": "2:01",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3964.167,
+   "clock": "0:08",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3965.167,
+   "clock": "0:07",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3966.167,
+   "clock": "0:06",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3967.167,
+   "clock": "0:05",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3968.167,
+   "clock": "0:04",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3969.167,
+   "clock": "0:03",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3970.167,
+   "clock": "0:02",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3971.167,
+   "clock": "0:01",
+   "icon": "hand",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3972.167,
+   "clock": "2:00",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3973.167,
+   "clock": "1:59",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3974.167,
+   "clock": "1:58",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3975.167,
+   "clock": "1:57",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3976.167,
+   "clock": "1:56",
+   "icon": "gamepad",
+   "layout": "top",
+   "source": "docs/measurements/clock/uscalaess2_q3_auto_end.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7300.0,
+   "clock": "2:30",
+   "icon": "none",
+   "layout": "top",
+   "source": "work sheet (2:30 hold, no icon)"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7389.8,
+   "clock": "2:30",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_start.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7390.8,
+   "clock": "2:29",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_start.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7391.8,
+   "clock": "2:28",
+   "icon": "robot",
+   "layout": "top",
+   "source": "docs/measurements/clock/auwaq_q8_start.png"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7580.0,
+   "clock": "0:00",
+   "icon": "none",
+   "layout": "top",
+   "source": "work sheet (0:00 after match)"
+  }
+ ],
+ "bar": [
+  {
+   "rel": "CNSHQ1/2026-11-14_p1_X3JzMaxkE6Y7PQro.mp4",
+   "t": 2097.5,
+   "bar": "preview",
+   "source": "cnshq1 sheet"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 3920.5,
+   "bar": "preview",
+   "source": "uscalaess2 sheet (2:51 countdown)"
+  },
+  {
+   "rel": "USCALAESS2/USCALAESS2_dPvQOBl46Lo.mp4",
+   "t": 7300.5,
+   "bar": "none",
+   "source": "lunch break"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 7300.5,
+   "bar": "none",
+   "source": "lunch break"
+  },
+  {
+   "rel": "AUWAQ/AUWAQ_Wcge4h-PBww.mp4",
+   "t": 7730.0,
+   "bar": "none",
+   "source": "results screen"
+  },
+  {
+   "rel": "CAONNYQ/CAONNYQ_yOgeBUF11Ac.mp4",
+   "t": 3700.0,
+   "bar": "preview",
+   "source": "caonnyq sheet (team preview, bottom)"
+  }
+ ]
+}

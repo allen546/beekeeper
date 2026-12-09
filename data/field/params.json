@@ -1,0 +1,193 @@
+{
+ "_doc": "Venue and camera constants of the field registration, with the archive value and where it came from. Archive = /Users/allen/Desktop/ftcscout, branch rewrite, commit 82a12cccfd53089386c2821eab5b8f181e6be511, file src/ftcscout/field.py (line numbers at that commit); report = docs/archive/*.md of the same repo. All values were tuned on Shanghai (CNSHQ1, CNSHQ2, 1280x720, broadcast overlay at the top) only. Hangzhou and other venues are untested: re-measure before trusting.",
+ "params": {
+  "min_inliers": {
+   "value": 16,
+   "source": "field.py L67 MIN_INLIERS"
+  },
+  "max_median_err_px": {
+   "value": 3.5,
+   "source": "field.py L68 MAX_MEDIAN_ERR_PX"
+  },
+  "final_min_ecc_cc": {
+   "value": 0.6,
+   "source": "NEW (reference-is-final mode). Floor for the ECC correlation of a clip plate against its reference. Measured on correct same-field matches: CNSHQ1_Q003 0.875, CNSHQ2_Q006 0.812 (tests/data/field; work/probe 2026-12-01, n=2) and 1.0 on the four references against themselves; wrong-field attempts gave 0.53-0.83, so cc alone does not tell the field (the background does). 0.6 is below both measured correct values; n=2, re-measure on the first marked venues."
+  },
+  "final_max_sift_ecc_px": {
+   "value": 8.0,
+   "source": "NEW (reference-is-final mode). Largest allowed disagreement between the SIFT-only and the ECC-refined plate-to-plate alignment, max over the image points (320,360), (960,360), (640,576) of a 1280x720 plate. It replaces the archive's silent fallback (max_ecc_corner_shift_px 12, field.py L69) that kept the SIFT-only H when ECC drifted. Measured on correct matches: CNSHQ1_Q003 0.72 px (206 inliers), CNSHQ2_Q006 5.40 px (56 inliers), references on themselves <= 0.03 px (n=2 non-reference plates; 8 = 1.5 x the largest). Re-measure on the first marked venues."
+  },
+  "sift_contrast_threshold": {
+   "value": 0.02,
+   "source": "field.py L376 and L1239 SIFT_create(contrastThreshold=0.02)"
+  },
+  "sift_edge_threshold": {
+   "value": 15,
+   "source": "field.py L376 and L1239 SIFT_create(edgeThreshold=15)"
+  },
+  "match_ratio": {
+   "value": 0.75,
+   "source": "field.py L1041 Lowe ratio"
+  },
+  "ransac_reproj_px": {
+   "value": 3.0,
+   "source": "field.py L1049 findHomography ransacReprojThreshold"
+  },
+  "refine_min_sides": {
+   "value": 3,
+   "source": "field.py L88 REFINE_MIN_SIDES"
+  },
+  "refine_max_rms_px": {
+   "value": 1.5,
+   "source": "field.py L89 REFINE_MAX_RMS_PX"
+  },
+  "refine_max_in_image_shift_px": {
+   "value": 120.0,
+   "source": "field.py L90 REFINE_MAX_IN_IMAGE_SHIFT_PX"
+  },
+  "rail_height_in": {
+   "value": 11.5,
+   "source": "field.py L104 RAIL_HEIGHT_IN; field-rail-report.md 'Camera settings: why rail 11.5 in' (AndyMark wall 12.125-12.3 in from the hall floor minus 0.59 in tiles). New venue: re-check (report 'Open: New venue')"
+  },
+  "rail_min_pts": {
+   "value": 40,
+   "source": "field.py L106 RAIL_MIN_PTS"
+  },
+  "rail_search_y0": {
+   "value": 470,
+   "source": "field.py L559 find_near_rail(y0=470); report 'Open: New venue': the rail detector assumes the rail is at y >= 470 on 720p"
+  },
+  "rail_search_x0": {
+   "value": 40,
+   "source": "field.py L559 find_near_rail(x0=40)"
+  },
+  "rail_search_x1": {
+   "value": 1240,
+   "source": "field.py L559 find_near_rail(x1=1240)"
+  },
+  "rail_search_step": {
+   "value": 6,
+   "source": "field.py L559 find_near_rail(step=6)"
+  },
+  "cam_max_rms_px": {
+   "value": 2.0,
+   "source": "field.py L107 CAM_MAX_RMS_PX"
+  },
+  "cam_variant": {
+   "value": "ppx",
+   "source": "field.py L627 CAM_VARIANT; report 'Camera settings' (square pixels, vertical principal point 0, horizontal fitted per clip)"
+  },
+  "cam_fixed_extras": {
+   "value": [
+    26.0,
+    5.0,
+    -0.06187540371808753
+   ],
+   "source": "field.py L626 CAM_FIXED_EXTRAS = (26.0, 5.0, log(0.94)); only used by variant 'fixed'"
+  },
+  "near_anchors_fld": {
+   "value": [
+    [
+     -48.0,
+     -66.0
+    ],
+    [
+     -48.0,
+     -54.0
+    ],
+    [
+     0.0,
+     -66.0
+    ],
+    [
+     0.0,
+     -54.0
+    ],
+    [
+     48.0,
+     -66.0
+    ],
+    [
+     48.0,
+     -54.0
+    ]
+   ],
+   "source": "field.py L109 NEAR_ANCHORS_FLD (x in -48,0,48; y in -66,-54), field inches"
+  },
+  "near_anchor_w": {
+   "value": 1.0,
+   "source": "field.py L110 NEAR_ANCHOR_W"
+  },
+  "hybrid_max_agree_px": {
+   "value": 30.0,
+   "source": "field.py L111 HYBRID_MAX_AGREE_PX (measured at in-image points with Y >= -24)"
+  },
+  "hybrid_agree_min_y_in": {
+   "value": -24.0,
+   "source": "field.py L963 (pts with Y >= -24)"
+  },
+  "bg_band_rows": {
+   "value": [
+    175,
+    370
+   ],
+   "source": "field.py L112 BG_BAND_ROWS: background above the far wall on 720p, Shanghai camera"
+  },
+  "bg_min_margin": {
+   "value": 0.08,
+   "source": "field.py L113 BG_MIN_MARGIN"
+  },
+  "mask_wall_rise_far_px": {
+   "value": 42.0,
+   "source": "field.py L266 far wall edge rises ~42 px on 720p"
+  },
+  "mask_wall_rise_near_px": {
+   "value": 25.0,
+   "source": "field.py L267 near wall edge rises ~25 px on 720p"
+  },
+  "mask_hive_rise_px": {
+   "value": 185,
+   "source": "field.py L283 HIVE structure rises ~180 px above its far feet on 720p (+5 px)"
+  },
+  "wall_radius": {
+   "value": 60.0,
+   "source": "field.py L427 find_wall_edges(radius=60)"
+  },
+  "wall_step": {
+   "value": 0.5,
+   "source": "field.py L428"
+  },
+  "wall_n": {
+   "value": 60,
+   "source": "field.py L429"
+  },
+  "wall_tmin": {
+   "value": -64.0,
+   "source": "field.py L430"
+  },
+  "wall_tmax": {
+   "value": 64.0,
+   "source": "field.py L431"
+  },
+  "wall_min_grad": {
+   "value": 4.5,
+   "source": "field.py L432"
+  },
+  "wall_floor_min": {
+   "value": 80.0,
+   "source": "field.py L433 (grey level of the floor)"
+  },
+  "wall_min_contrast": {
+   "value": 28.0,
+   "source": "field.py L434"
+  },
+  "band_bottom_title_px": {
+   "value": 55,
+   "source": "NEW 2026-12-03. Title strip above the clock rows (box y 600) of a bottom bar: first bar row 550 on 11 of the 12 bottom-bar S0b plates and 547 (edge from 545) on USRINKS, by row edges and by eye (docs/measurements/2026-12-02-s0b-refs.md). 55 = 600 - 545."
+  },
+  "band_pad_px": {
+   "value": 0,
+   "source": "NEW (not in the archive): archive OVERLAY_ROWS=170 (field.py L37) equals the bottom row of the clock box the locator finds on the Shanghai reference plates (find_clock_box on CNSHQ1_Q007 and CNSHQ2_Q012: Box(w=136,h=120,x=572,y=50), rows 50..170), so pad 0 reproduces the archive band (0,170) there; pad turns a located box into the excluded row band"
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "train_events": [
+  "AUWAQ",
+  "CNSHQ1"
+ ],
+ "inputs": [
+  "work/header/all/r2",
+  "work/header/all/r2b",
+  "work/header/all/r2c",
+  "work/header/unl"
+ ],
+ "train_strips": {
+  "AUWAQ": 24,
+  "CNSHQ1": 53
+ },
+ "skipped_train": [],
+ "digit_counts": {
+  "0": 5,
+  "1": 45,
+  "2": 20,
+  "3": 53,
+  "4": 9,
+  "5": 9,
+  "6": 51,
+  "7": 24,
+  "8": 5,
+  "9": 4
+ },
+ "word_counts": {
+  "Match": 18,
+  "Playoff": 18,
+  "Practice": 6,
+  "Qualification": 53,
+  "of": 59
+ },
+ "test": {
+  "AUWAQ": {
+   "n": 24,
+   "right": 24,
+   "none": 0,
+   "wrong": [],
+   "heldout": false
+  },
+  "CAONNYQ": {
+   "n": 31,
+   "right": 31,
+   "none": 0,
+   "wrong": [],
+   "heldout": true
+  },
+  "CNHAQ1": {
+   "n": 38,
+   "right": 38,
+   "none": 0,
+   "wrong": [],
+   "heldout": true
+  },
+  "CNSHQ1": {
+   "n": 53,
+   "right": 53,
+   "none": 0,
+   "wrong": [],
+   "heldout": false
+  },
+  "CNSHQ2": {
+   "n": 46,
+   "right": 46,
+   "none": 0,
+   "wrong": [],
+   "heldout": true
+  },
+  "USCALAESS2": {
+   "n": 16,
+   "right": 16,
+   "none": 0,
+   "wrong": [],
+   "heldout": true
+  },
+  "USCALAESS3": {
+   "n": 16,
+   "right": 16,
+   "none": 0,
+   "wrong": [],
+   "heldout": true
+  }
+ }
+}

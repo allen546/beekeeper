@@ -1,0 +1,133 @@
+{
+  "note": "The one place train/held-out lists live. Every builder and evaluator reads this file; tests/stage1/test_splits.py fails if a held-out item reaches a training input. Overlay glyphs are split by event: the overlay is rendered by FTC Live and differs by stream path, not by team. Robot models must split by connected team groups (CLAUDE.md), not by event.",
+  "overlay_glyphs": {
+    "train_events": [
+      "CNSHQ1",
+      "AUWAQ"
+    ],
+    "heldout_events": [
+      "CAONNYQ",
+      "USCALAESS2",
+      "CNHAQ1",
+      "CNSHQ2",
+      "USCALAESS3",
+      "USMIBEQ",
+      "USMIWMM1",
+      "USMIWMM2",
+      "USORHIN",
+      "USWABAM1",
+      "USWABAM2",
+      "USWABON1",
+      "USWIR30H"
+    ]
+  },
+  "shot_accuracy": {
+    "note": "Shot-accuracy models (CELL count, ball detector, join). Split by connected team groups (scripts/splits/team_groups.py; docs/measurements/2026-12-02-split-and-views.md). Approved by Allen 2026-12-02 with both recommendations.",
+    "dev_events": [
+      "CNHAQ1",
+      "CNHAQ2",
+      "CNSHQ1",
+      "CNSHQ2",
+      "USWABAM1",
+      "USWABAM2",
+      "USWABON1",
+      "USCALAESS2",
+      "USCALAESS3",
+      "AUWAQ"
+    ],
+    "heldout_events": [
+      "CAONNYQ",
+      "USMIBEQ",
+      "USMITEQ",
+      "USMIWMM1",
+      "USMIWMM2",
+      "USIAMILKM1",
+      "USMOKSSWM2",
+      "USOREUN",
+      "USRINKS",
+      "USWIR30H"
+    ],
+    "excluded_clips": {
+      "clips": [
+        "CAONNYQ-Q009",
+        "USMIBEQ-Q028",
+        "USMITEQ-Q039",
+        "USIAMILKM1-Q011",
+        "CAONNYQ-Q014",
+        "USMIBEQ-Q012",
+        "USMITEQ-Q020",
+        "USMIWMM1-Q009",
+        "USMIWMM2-Q007",
+        "USIAMILKM1-Q019",
+        "USMOKSSWM2-Q005",
+        "USOREUN-Q004",
+        "USRINKS-Q001",
+        "USWIR30H-Q006u"
+      ],
+      "reason": "one frame at 156 s read for the probe (row readability); not used for testing; 2026-12-04: frames of these clips were read for the visibility check (11 frames each, docs/measurements/2026-12-04-visibility-check.md) and USIAMILKM1-Q011 for the S0 probe (trail images, docs/measurements/2026-12-04-s0-probe-launch-visibility.md)"
+    },
+    "no_train_labels": {
+      "clips": [
+        "CNSHQ1-Q003",
+        "CNSHQ1-Q008",
+        "CNSHQ1-Q013",
+        "CNSHQ1-Q029",
+        "CNSHQ1-Q036",
+        "CNSHQ1-S01",
+        "CNSHQ1-S06",
+        "CNSHQ1-S08"
+      ],
+      "reason": "team 28660 log matches; results reported as within-group, never as held-out"
+    },
+    "roster_caveat": {
+      "USWIR30H": "not on FTCScout (refetched 2026-12-02); roster = overlay reads of its 2 clips"
+    }
+  },
+  "robot_tracker": {
+    "note": "Robot tracker (detect, signs, solve). A clip watched or used to debug the tracker is dev for the tracker only (README: held-out refreshes per stage). The earlier tracked clips (CNHAQ1-Q007, CNSHQ1-Q007, CNSHQ2-Q011, CNSHQ2-Q030) are not classified here yet.",
+    "dev_clips": [
+      "CNHAQ2-Q007",
+      "USMITEQ-Q041",
+      "USWABAM2-Q007",
+      "CNHAQ1-Q033",
+      "CNHAQ2-Q019",
+      "USMITEQ-Q039",
+      "CNHAQ2-Q030",
+      "CNHAQ1-Q024",
+      "USMITEQ-Q045"
+    ],
+    "dev_clips_source": "Allen, 2026-12-05 (chat), after watching the replays (first 3 marked dev by Allen; CNHAQ1-Q033, CNHAQ2-Q019, USMITEQ-Q039 watched by Allen the same day); docs/measurements/2026-12-05-tracker-unlabeled-venues.md CNHAQ2-Q030, CNHAQ1-Q024, USMITEQ-Q045: held-out check of the hidden pass (tracker plan step 5), watched by Allen 2026-12-06; USMITEQ-Q045 then drove a rule change."
+  },
+  "robot_detector": {
+    "note": "Detector retrain (v4) from tracked clips (docs/tracker-occlusion-plan.md, 'Training data'). The training-set builder reads this section; tests/stage1/test_splits.py checks it. Set size: full set after these exclusions (Allen, 2026-12-06). Retrain dropped (Allen, 2026-12-06); the section is kept consistent with robot_tracker in case it returns.",
+    "heldout_events": [
+      "USIAMILKM1",
+      "USMOKSSWM2",
+      "USWABAM1"
+    ],
+    "heldout_events_source": "Allen, 2026-12-05; docs/tracker-occlusion-plan.md 'Held out'",
+    "excluded_clips": {
+      "dev_of_robot_tracker": {
+        "clips": [
+          "CNHAQ2-Q007",
+          "USMITEQ-Q041",
+          "USWABAM2-Q007",
+          "CNHAQ1-Q033",
+          "CNHAQ2-Q019",
+          "USMITEQ-Q039",
+          "CNHAQ2-Q030",
+          "CNHAQ1-Q024",
+          "USMITEQ-Q045"
+        ],
+        "reason": "robot_tracker dev clips; the YOLO11s vs YOLO26s choice is made on their hidden frames, so they must not train (Allen, 2026-12-06)"
+      },
+      "robot_not_on_field": {
+        "clips": [
+          "USRINKS-Q001",
+          "USWABAM2-Q009"
+        ],
+        "reason": "FTCScout onField false (8413 in USRINKS-Q001, 18693 in USWABAM2-Q009; data/ftcscout_cache/2026/<event>.json); the tracker gave the missing team to a static spot, so its box was labelled a robot. Allen watched both: only 3 robots (2026-12-06)"
+      }
+    }
+  }
+}

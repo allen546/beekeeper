@@ -1,0 +1,10 @@
+models/*
+!models/SHA256SUMS
+.venv/
+__pycache__/
+*.pyc
+work/
+.DS_Store
+CLAUDE.local.md
+hf/stats/*.csv
+hf/stats/summary.json

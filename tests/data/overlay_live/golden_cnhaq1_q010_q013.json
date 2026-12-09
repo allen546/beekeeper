@@ -1,0 +1,165 @@
+{
+ "note": "Golden for tests/test_overlay_live_golden.py. manifest = lab clip manifest on the Pi (/mnt/ftc-store/store/clips/manifest.jsonl, rows of CNHAQ1 raw 8250980/082505_006.ts), fields match_id, raw_rel_path, timing (raw_start_s, raw_end_s = source video PTS of that raw file), teams. The test window q010_q013.ts was cut with ffmpeg -copyts -c copy -ss 240 -t 1330 from that raw file, so its frame PTS equal the raw file PTS (no conversion). ftcscout = data/ftcscout_cache/2026/CNHAQ1.json (lab repo), matches[].scores.<alliance>.tips (= autoHiveTips + dcHiveTips), teams by alliance.",
+ "matches": [
+  {
+   "match_id": "CNHAQ1-Q010",
+   "raw_rel_path": "CNHAQ1/2026-11-28/8250980/082505_006.ts",
+   "raw_start_s": 292.9,
+   "raw_end_s": 450.934,
+   "start_method": "clock_auto_end",
+   "start_err_s": 0.016666666666666666,
+   "manifest_teams": {
+    "blue": [
+     24567,
+     27570
+    ],
+    "red": [
+     8347,
+     24255
+    ]
+   },
+   "ftcscout_teams": {
+    "red": [
+     8347,
+     24255
+    ],
+    "blue": [
+     24567,
+     27570
+    ]
+   },
+   "ftcscout_tips": {
+    "red": 4,
+    "blue": 5
+   },
+   "ftcscout_auto_hive_tips": {
+    "red": 1,
+    "blue": 2
+   },
+   "ftcscout_dc_hive_tips": {
+    "red": 3,
+    "blue": 3
+   }
+  },
+  {
+   "match_id": "CNHAQ1-Q011",
+   "raw_rel_path": "CNHAQ1/2026-11-28/8250980/082505_006.ts",
+   "raw_start_s": 647.567,
+   "raw_end_s": 805.6,
+   "start_method": "clock_auto_end",
+   "start_err_s": 0.016666666666666666,
+   "manifest_teams": {
+    "blue": [
+     19600,
+     37505
+    ],
+    "red": [
+     19726,
+     22385
+    ]
+   },
+   "ftcscout_teams": {
+    "red": [
+     19726,
+     22385
+    ],
+    "blue": [
+     19600,
+     37505
+    ]
+   },
+   "ftcscout_tips": {
+    "red": 0,
+    "blue": 7
+   },
+   "ftcscout_auto_hive_tips": {
+    "red": 0,
+    "blue": 2
+   },
+   "ftcscout_dc_hive_tips": {
+    "red": 0,
+    "blue": 5
+   }
+  },
+  {
+   "match_id": "CNHAQ1-Q012",
+   "raw_rel_path": "CNHAQ1/2026-11-28/8250980/082505_006.ts",
+   "raw_start_s": 1003.6669999999999,
+   "raw_end_s": 1161.7,
+   "start_method": "clock_auto_end",
+   "start_err_s": 0.016666666666666666,
+   "manifest_teams": {
+    "blue": [
+     22389,
+     23845
+    ],
+    "red": [
+     19419,
+     19581
+    ]
+   },
+   "ftcscout_teams": {
+    "red": [
+     19419,
+     19581
+    ],
+    "blue": [
+     22389,
+     23845
+    ]
+   },
+   "ftcscout_tips": {
+    "red": 3,
+    "blue": 11
+   },
+   "ftcscout_auto_hive_tips": {
+    "red": 1,
+    "blue": 2
+   },
+   "ftcscout_dc_hive_tips": {
+    "red": 2,
+    "blue": 9
+   }
+  },
+  {
+   "match_id": "CNHAQ1-Q013",
+   "raw_rel_path": "CNHAQ1/2026-11-28/8250980/082505_006.ts",
+   "raw_start_s": 1366.134,
+   "raw_end_s": 1524.167,
+   "start_method": "clock_auto_end",
+   "start_err_s": 0.016666666666666666,
+   "manifest_teams": {
+    "blue": [
+     32198,
+     37505
+    ],
+    "red": [
+     12527,
+     24567
+    ]
+   },
+   "ftcscout_teams": {
+    "red": [
+     12527,
+     24567
+    ],
+    "blue": [
+     32198,
+     37505
+    ]
+   },
+   "ftcscout_tips": {
+    "red": 10,
+    "blue": 5
+   },
+   "ftcscout_auto_hive_tips": {
+    "red": 2,
+    "blue": 2
+   },
+   "ftcscout_dc_hive_tips": {
+    "red": 8,
+    "blue": 3
+   }
+  }
+ ]
+}

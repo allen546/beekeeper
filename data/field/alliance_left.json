@@ -1,0 +1,197 @@
+{
+ "_about": "Which alliance's HIVE is on the left (field -X) in the picture, per (event, registration ref). The field is the same after a half turn, so a registration cannot tell; this is a venue fact. Measured 2026-12-05 by scripts/hive/h1_index.py votes (git commit in the H1 commit that adds this file): per clip, the median over settled end frames (match time 159 s to clip end) of hive_crop.side_score (red and blue pixel counts, left vs right whole-HIVE box), clear when |score| >= 0.5. votes = clips per decision; every key has one clear decision and no clear vote against it. Person check: work/hive_crops/venue_sides.jpg (scripts/hive/h1_sheets.py venues); not yet checked by a person. Keys use the event of the clip and the ref of its registration (USMIWMM2 has clips registered on the USMIWMM1 ref and on its own).",
+ "sides": {
+  "AUWAQ|AUWAQ_2026-11-15_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 16
+   },
+   "example": "AUWAQ-Q017"
+  },
+  "CAONNYQ|CAONNYQ_2026-11-21_main": {
+   "alliance_left": "red",
+   "votes": {
+    "unclear": 1,
+    "red": 22
+   },
+   "example": "CAONNYQ-Q024"
+  },
+  "CNHAQ1|CNHAQ1_2026-11-28_view1": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 17
+   },
+   "example": "CNHAQ1-Q035"
+  },
+  "CNHAQ1|CNHAQ1_2026-11-28_view2": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 13
+   },
+   "example": "CNHAQ1-Q032"
+  },
+  "CNHAQ2|CNHAQ2_2026-11-29_view1": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 13
+   },
+   "example": "CNHAQ2-Q029"
+  },
+  "CNHAQ2|CNHAQ2_2026-11-29_view2": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 11
+   },
+   "example": "CNHAQ2-Q034"
+  },
+  "CNSHQ1|2026-11-14_fieldA": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 14
+   },
+   "example": "CNSHQ1-Q035"
+  },
+  "CNSHQ1|2026-11-14_fieldB": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 13
+   },
+   "example": "CNSHQ1-Q036"
+  },
+  "CNSHQ1|2026-11-15_fieldA": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 2
+   },
+   "example": "CNSHQ1-Q033"
+  },
+  "CNSHQ1|2026-11-15_fieldB": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 1
+   },
+   "example": "CNSHQ1-Q024"
+  },
+  "CNSHQ2|2026-11-14_fieldA": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 3,
+    "unclear": 1
+   },
+   "example": "CNSHQ2-Q013"
+  },
+  "CNSHQ2|2026-11-14_fieldB": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 2
+   },
+   "example": "CNSHQ2-Q004"
+  },
+  "CNSHQ2|2026-11-15_fieldA": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 9
+   },
+   "example": "CNSHQ2-Q033"
+  },
+  "CNSHQ2|2026-11-15_fieldB": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 9
+   },
+   "example": "CNSHQ2-Q034"
+  },
+  "USCALAESS2|USCALAESS2_2026-11-07_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 10
+   },
+   "example": "USCALAESS2-Q017"
+  },
+  "USCALAESS3|USCALAESS3_2026-11-21_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 15
+   },
+   "example": "USCALAESS3-Q018"
+  },
+  "USIAMILKM1|USIAMILKM1_2026-11-21_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 7
+   },
+   "example": "USIAMILKM1-Q018"
+  },
+  "USMIBEQ|USMIBEQ_2026-11-07_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 15
+   },
+   "example": "USMIBEQ-Q033"
+  },
+  "USMITEQ|USMITEQ_2026-11-21_view1": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 17,
+    "unclear": 1
+   },
+   "example": "USMITEQ-Q045"
+  },
+  "USMIWMM1|USMIWMM1_2026-11-06_main": {
+   "alliance_left": "blue",
+   "votes": {
+    "blue": 14
+   },
+   "example": "USMIWMM1-Q014"
+  },
+  "USMIWMM2|USMIWMM1_2026-11-06_main": {
+   "alliance_left": "blue",
+   "votes": {
+    "blue": 1
+   },
+   "example": "USMIWMM2-Q007"
+  },
+  "USMIWMM2|USMIWMM2_2026-11-07_main": {
+   "alliance_left": "blue",
+   "votes": {
+    "blue": 1
+   },
+   "example": "USMIWMM2-Q006"
+  },
+  "USMOKSSWM2|USMOKSSWM2_2026-11-21_main": {
+   "alliance_left": "blue",
+   "votes": {
+    "blue": 11
+   },
+   "example": "USMOKSSWM2-Q011"
+  },
+  "USOREUN|USOREUN_2026-10-31_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 3
+   },
+   "example": "USOREUN-Q006"
+  },
+  "USRINKS|USRINKS_2026-11-21_main": {
+   "alliance_left": "blue",
+   "votes": {
+    "blue": 6
+   },
+   "example": "USRINKS-Q006"
+  },
+  "USWABAM1|USWABAM1_2026-10-31_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 24
+   },
+   "example": "USWABAM1-Q024"
+  },
+  "USWABAM2|USWABAM2_2026-11-21_main": {
+   "alliance_left": "red",
+   "votes": {
+    "red": 23
+   },
+   "example": "USWABAM2-Q024"
+  }
+ }
+}

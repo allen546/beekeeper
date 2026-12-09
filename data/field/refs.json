@@ -1,0 +1,7864 @@
+{
+ "_provenance": {
+  "archive_repo": "/Users/allen/Desktop/ftcscout",
+  "archive_file": "data/field_refs.json on branch main",
+  "archive_commit_main": "6ddf557a96f77fd20f69eb4c0c603fbac83dd6df",
+  "note": "Copied unchanged except: 'plate' now points to ref_plates/ next to this file (archive: data/ref_plates/ and Pi /mnt/pi-data/ftcscout-field/data/ref_plates/, md5 of CNSHQ1_Q007 identical to scratch/field_v1/plates); 'archive_plate' keeps the archive path; 'overlay_band' (rows [0,170], top bar) was implicit in the archive (default overlay 'top', OVERLAY_ROWS=170) and is now explicit. 'source' values ('marked', from the archive's marking tool) come from the archive; nobody re-checked them in this repo. All refs are Shanghai (CNSHQ1 day 2026-11-14, CNSHQ2 day 2026-11-15), 1280x720, 2 fields per day.",
+  "plate_provenance": "Median plates of the archive's make_plate (fps 0.4 full decode of the match clip), Pi /mnt/pi-data/ftcscout-field/scratch/field_v1/plates/",
+  "events_note": "'events' is NEW: the venue coverage of each reference (Shanghai: events CNSHQ1 and CNSHQ2, the two events the archive registered, 107 clips). A clip of any other event gets status manual: the archive's method has no venue check and on CNHAQ1 (Hangzhou) it returns a plausible fit from ~20 SIFT inliers that nobody validated."
+ },
+ "refs": [
+  {
+   "name": "AUWAQ_2026-11-15_main",
+   "day": "2026-11-15",
+   "view": "main",
+   "plate": "ref_plates/AUWAQ_2026-11-15_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-02",
+   "plate_source": "median plate of AUWAQ-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      348.0,
+      447.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      987.0,
+      454.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      254.0,
+      539.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      1071.0,
+      547.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      157.0,
+      640.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1158.0,
+      652.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      527.0,
+      510.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      790.0,
+      512.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      500.0,
+      578.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      808.0,
+      579.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      312.0,
+      634.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      651.0,
+      636.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      999.0,
+      646.0
+     ],
+     "field": [
+      48.0,
+      -48.0
+     ],
+     "label": "p48_m48"
+    },
+    {
+     "img": [
+      646.0,
+      707.0
+     ],
+     "field": [
+      0.0,
+      -72.0
+     ],
+     "label": "near_0"
+    }
+   ],
+   "H": [
+    [
+     -0.6013322903005027,
+     -0.04049118382236172,
+     417.0354891261051
+    ],
+    [
+     -0.021918825994840026,
+     2.0649661006604325,
+     -1106.5912659828648
+    ],
+    [
+     -2.1891503965455065e-05,
+     -0.00812244859751273,
+     1.0
+    ]
+   ],
+   "inliers": 14,
+   "total_points": 14,
+   "median_error_in": 1.19795080633831,
+   "max_error_in": 2.724494039021527,
+   "median_error_px": 2.3394410568196014,
+   "point_errors_in": [
+    0.474,
+    1.601,
+    0.423,
+    0.199,
+    2.724,
+    2.043,
+    1.231,
+    1.51,
+    1.094,
+    0.316,
+    1.362,
+    1.959,
+    1.165,
+    0.695
+   ],
+   "overlay_band": [
+    0,
+    168
+   ],
+   "events": [
+    "AUWAQ"
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "lens_k_sd": null,
+   "max_error_px": 8.51093615375501,
+   "point_errors_px": [
+    1.05,
+    2.01,
+    1.51,
+    1.02,
+    6.89,
+    6.71,
+    2.44,
+    2.17,
+    3.58,
+    0.67,
+    5.86,
+    4.92,
+    8.51,
+    2.24
+   ],
+   "refit": {
+    "date": "2026-12-03",
+    "code": "8827a58",
+    "command": "scripts/field/refit_refs.py",
+    "from": "field-inch RANSAC fit (3 in)",
+    "points": "unchanged"
+   }
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       588.0,
+       240.0
+      ],
+      "projected": [
+       587.0,
+       232.2
+      ],
+      "err_px": 7.9,
+      "err_in_height": 2.11
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       655.0,
+       237.0
+      ],
+      "projected": [
+       653.4,
+       230.9
+      ],
+      "err_px": 6.3,
+      "err_in_height": 1.65
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       715.0,
+       238.0
+      ],
+      "projected": [
+       719.9,
+       230.1
+      ],
+      "err_px": 9.3,
+      "err_in_height": 2.13
+     }
+    ],
+    "max_err_px": 9.3,
+    "max_err_in_height": 2.13,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "name": "CAONNYQ_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/CAONNYQ_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of CAONNYQ-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      403.7,
+      293.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      916.0,
+      284.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      332.0,
+      387.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      987.0,
+      375.9
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      264.0,
+      480.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1051.0,
+      471.9
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      548.5,
+      354.3
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      769.8,
+      352.2
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      530.4,
+      420.4
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      787.9,
+      416.2
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      383.0,
+      484.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      658.0,
+      480.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      932.5,
+      477.4
+     ],
+     "field": [
+      48.0,
+      -48.0
+     ],
+     "label": "p48_m48"
+    }
+   ],
+   "H": [
+    [
+     0.8070852298104698,
+     0.007832658126262155,
+     -535.0652292498492
+    ],
+    [
+     -0.03080011074260993,
+     -1.686811335578297,
+     678.4788799260994
+    ],
+    [
+     0.000231700873068403,
+     0.007006694796442186,
+     1.0
+    ]
+   ],
+   "lens_k": -0.2062,
+   "aspect": 0.75,
+   "lens_k_sd": 0.0177,
+   "inliers": 13,
+   "total_points": 13,
+   "median_error_in": 0.5665284339404149,
+   "max_error_in": 1.9098814315970212,
+   "median_error_px": 1.2692040952174404,
+   "max_error_px": 4.511937022715169,
+   "point_errors_in": [
+    0.366,
+    1.91,
+    0.695,
+    0.567,
+    0.033,
+    0.994,
+    0.83,
+    1.509,
+    0.043,
+    0.398,
+    0.283,
+    1.75,
+    0.446
+   ],
+   "point_errors_px": [
+    0.61,
+    1.98,
+    1.19,
+    0.9,
+    0.14,
+    2.4,
+    1.96,
+    2.36,
+    0.19,
+    1.35,
+    1.05,
+    4.51,
+    1.27
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "CAONNYQ"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       621.0,
+       136.0
+      ],
+      "projected": [
+       623.1,
+       128.9
+      ],
+      "err_px": 7.4,
+      "err_in_height": 1.84
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       687.0,
+       136.0
+      ],
+      "projected": [
+       683.3,
+       130.0
+      ],
+      "err_px": 7.0,
+      "err_in_height": 1.55
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       745.0,
+       140.0
+      ],
+      "projected": [
+       743.2,
+       131.9
+      ],
+      "err_px": 8.3,
+      "err_in_height": 2.11
+     }
+    ],
+    "max_err_px": 8.3,
+    "max_err_in_height": 2.11,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "name": "USIAMILKM1_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/USIAMILKM1_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USIAMILKM1-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      442.0,
+      122.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      919.0,
+      133.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      389.0,
+      280.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      967.0,
+      291.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      342.0,
+      430.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1005.0,
+      441.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      582.0,
+      231.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      779.0,
+      241.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      567.0,
+      342.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      791.0,
+      348.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      446.0,
+      431.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      677.0,
+      437.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      907.0,
+      444.0
+     ],
+     "field": [
+      48.0,
+      -48.0
+     ],
+     "label": "p48_m48"
+    },
+    {
+     "img": [
+      676.0,
+      535.0
+     ],
+     "field": [
+      0.0,
+      -72.0
+     ],
+     "label": "near_0"
+    }
+   ],
+   "H": [
+    [
+     0.33112307983636247,
+     0.005847631745550932,
+     -227.01695624184651
+    ],
+    [
+     0.009750049702375047,
+     -0.4988269954423985,
+     134.95651964241736
+    ],
+    [
+     4.9751653293573405e-06,
+     0.001412920938527275,
+     1.0
+    ]
+   ],
+   "lens_k": -0.2057,
+   "aspect": 1.0,
+   "lens_k_sd": 0.0343,
+   "inliers": 14,
+   "total_points": 14,
+   "median_error_in": 0.7680808864780915,
+   "max_error_in": 2.052979318192428,
+   "median_error_px": 2.606505096065998,
+   "max_error_px": 5.087552822363527,
+   "point_errors_in": [
+    0.841,
+    1.174,
+    0.612,
+    1.051,
+    0.375,
+    0.405,
+    0.288,
+    2.053,
+    0.871,
+    1.2,
+    0.752,
+    0.785,
+    0.747,
+    0.153
+   ],
+   "point_errors_px": [
+    1.58,
+    2.08,
+    2.41,
+    3.15,
+    1.31,
+    1.66,
+    1.0,
+    5.09,
+    3.16,
+    4.09,
+    2.8,
+    2.96,
+    3.34,
+    0.71
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USIAMILKM1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       591.0,
+       274.0
+      ],
+      "projected": [
+       592.8,
+       263.0
+      ],
+      "err_px": 11.2,
+      "err_in_height": 1.95
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       667.0,
+       272.0
+      ],
+      "projected": [
+       666.8,
+       261.4
+      ],
+      "err_px": 10.6,
+      "err_in_height": 1.86
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       738.0,
+       270.0
+      ],
+      "projected": [
+       740.5,
+       260.5
+      ],
+      "err_px": 9.8,
+      "err_in_height": 1.67
+     }
+    ],
+    "max_err_px": 11.2,
+    "max_err_in_height": 1.95,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      326.0,
+      469.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      285.0,
+      523.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      359.0,
+      424.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1081.0,
+      547.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      967.0,
+      415.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1044.0,
+      502.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "mirrored": true,
+   "name": "USWABON1_2026-10-17_main",
+   "day": "2026-10-17",
+   "view": "main",
+   "plate": "ref_plates/USWABON1_2026-10-17_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USWABON1-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      389.0,
+      381.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      664.0,
+      380.0
+     ],
+     "field": [
+      0.0,
+      72.0
+     ],
+     "label": "far_0"
+    },
+    {
+     "img": [
+      931.0,
+      368.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      368.0,
+      411.0
+     ],
+     "field": [
+      -72.0,
+      48.0
+     ],
+     "label": "L_p48"
+    },
+    {
+     "img": [
+      953.0,
+      399.0
+     ],
+     "field": [
+      72.0,
+      48.0
+     ],
+     "label": "R_p48"
+    },
+    {
+     "img": [
+      338.0,
+      447.0
+     ],
+     "field": [
+      -72.0,
+      24.0
+     ],
+     "label": "L_p24"
+    },
+    {
+     "img": [
+      987.0,
+      437.0
+     ],
+     "field": [
+      72.0,
+      24.0
+     ],
+     "label": "R_p24"
+    },
+    {
+     "img": [
+      308.0,
+      494.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      1025.0,
+      479.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      269.0,
+      546.0
+     ],
+     "field": [
+      -72.0,
+      -24.0
+     ],
+     "label": "L_m24"
+    },
+    {
+     "img": [
+      1070.0,
+      530.0
+     ],
+     "field": [
+      72.0,
+      -24.0
+     ],
+     "label": "R_m24"
+    },
+    {
+     "img": [
+      547.0,
+      451.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      790.0,
+      452.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      524.0,
+      543.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      816.0,
+      538.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    }
+   ],
+   "wall_errors_px": [
+    1.42,
+    0.18,
+    0.82,
+    -0.76,
+    -1.8,
+    -0.45
+   ],
+   "H": [
+    [
+     -0.9314378504924312,
+     0.06033766599968562,
+     593.802219423883
+    ],
+    [
+     0.03422750114429093,
+     2.1857429678636007,
+     -1107.5025026994915
+    ],
+    [
+     -0.00026945123511983406,
+     -0.011851421040333524,
+     1.0
+    ]
+   ],
+   "lens_k": -0.2315,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": 0.0204,
+   "inliers": 15,
+   "total_points": 15,
+   "median_error_in": 0.7377878137411663,
+   "max_error_in": 3.0189306280459083,
+   "median_error_px": 2.2451946492326447,
+   "max_error_px": 5.454218007399045,
+   "point_errors_in": [
+    0.646,
+    3.019,
+    2.778,
+    0.067,
+    1.187,
+    0.738,
+    0.953,
+    1.061,
+    0.425,
+    0.207,
+    0.41,
+    2.992,
+    0.803,
+    0.516,
+    0.175
+   ],
+   "point_errors_px": [
+    2.29,
+    4.15,
+    3.16,
+    0.21,
+    3.57,
+    2.25,
+    1.54,
+    2.13,
+    1.05,
+    0.99,
+    1.86,
+    5.45,
+    3.84,
+    2.41,
+    0.9
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USWABON1"
+   ],
+   "removed_points": {
+    "points": [
+     {
+      "img": [
+       442.0,
+       448.0
+      ],
+      "field": [
+       -48.0,
+       24.0
+      ],
+      "label": "m48_p24"
+     },
+     {
+      "img": [
+       666.0,
+       445.0
+      ],
+      "field": [
+       0.0,
+       24.0
+      ],
+      "label": "0_p24"
+     },
+     {
+      "img": [
+       883.0,
+       439.0
+      ],
+      "field": [
+       48.0,
+       24.0
+      ],
+      "label": "p48_p24"
+     },
+     {
+      "img": [
+       417.0,
+       499.0
+      ],
+      "field": [
+       -48.0,
+       0.0
+      ],
+      "label": "m48_0"
+     },
+     {
+      "img": [
+       669.0,
+       497.0
+      ],
+      "field": [
+       0.0,
+       0.0
+      ],
+      "label": "0_0"
+     },
+     {
+      "img": [
+       918.0,
+       489.0
+      ],
+      "field": [
+       48.0,
+       0.0
+      ],
+      "label": "p48_0"
+     },
+     {
+      "img": [
+       392.0,
+       547.0
+      ],
+      "field": [
+       -48.0,
+       -24.0
+      ],
+      "label": "m48_m24"
+     },
+     {
+      "img": [
+       669.0,
+       548.0
+      ],
+      "field": [
+       0.0,
+       -24.0
+      ],
+      "label": "0_m24"
+     },
+     {
+      "img": [
+       941.0,
+       540.0
+      ],
+      "field": [
+       48.0,
+       -24.0
+      ],
+      "label": "p48_m24"
+     }
+    ],
+    "date": "2026-12-03",
+    "reason": "Allen: 'delete. Only one or two are relatively concrete.' (9 middle seams; which are concrete was not said)"
+   }
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       554.0,
+       140.0
+      ],
+      "projected": [
+       553.6,
+       133.6
+      ],
+      "err_px": 6.4,
+      "err_in_height": 1.18
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       627.0,
+       141.0
+      ],
+      "projected": [
+       625.6,
+       131.7
+      ],
+      "err_px": 9.4,
+      "err_in_height": 1.71
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       699.0,
+       140.0
+      ],
+      "projected": [
+       697.7,
+       130.4
+      ],
+      "err_px": 9.7,
+      "err_in_height": 1.77
+     }
+    ],
+    "max_err_px": 9.7,
+    "max_err_in_height": 1.77,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "name": "USWABAM1_2026-10-31_main",
+   "day": "2026-10-31",
+   "view": "main",
+   "plate": "ref_plates/USWABAM1_2026-10-31_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USWABAM1-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      353.0,
+      227.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      918.0,
+      211.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      272.0,
+      359.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      993.0,
+      345.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      193.0,
+      495.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1075.0,
+      480.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      512.0,
+      313.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      755.0,
+      312.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      491.0,
+      408.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      773.0,
+      402.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      330.0,
+      492.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      630.0,
+      492.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      930.0,
+      489.0
+     ],
+     "field": [
+      48.0,
+      -48.0
+     ],
+     "label": "p48_m48"
+    }
+   ],
+   "H": [
+    [
+     0.501787021783627,
+     0.009149402987598473,
+     -320.17491659886326
+    ],
+    [
+     -0.019794889455035432,
+     -1.0877059136642002,
+     395.75725374869296
+    ],
+    [
+     0.00011612648473250131,
+     0.004355165085490444,
+     1.0
+    ]
+   ],
+   "lens_k": -0.0996,
+   "aspect": 1.0,
+   "lens_k_sd": 0.0224,
+   "inliers": 13,
+   "total_points": 13,
+   "median_error_in": 0.7809667973181131,
+   "max_error_in": 3.6340581061733115,
+   "median_error_px": 3.0475255768924168,
+   "max_error_px": 6.131688493884646,
+   "point_errors_in": [
+    0.362,
+    3.634,
+    0.068,
+    0.759,
+    0.115,
+    0.517,
+    0.794,
+    2.504,
+    1.008,
+    0.781,
+    1.171,
+    0.637,
+    0.786
+   ],
+   "point_errors_px": [
+    1.17,
+    5.08,
+    0.22,
+    3.69,
+    0.67,
+    2.22,
+    2.46,
+    6.13,
+    3.16,
+    3.54,
+    3.96,
+    2.44,
+    3.05
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USWABAM1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       553.0,
+       106.0
+      ],
+      "projected": [
+       556.5,
+       110.0
+      ],
+      "err_px": 5.3,
+      "err_in_height": 0.81
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       638.0,
+       105.0
+      ],
+      "projected": [
+       635.0,
+       110.6
+      ],
+      "err_px": 6.4,
+      "err_in_height": 1.16
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       716.0,
+       108.0
+      ],
+      "projected": [
+       713.6,
+       111.3
+      ],
+      "err_px": 4.1,
+      "err_in_height": 0.67
+     }
+    ],
+    "max_err_px": 6.4,
+    "max_err_in_height": 1.16,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      31.0,
+      514.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      379.0,
+      197.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      13.0,
+      533.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1235.0,
+      546.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      907.0,
+      205.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1045.0,
+      344.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USMOKSSWM2_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/USMOKSSWM2_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USMOKSSWM2-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      417.0,
+      161.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      873.0,
+      166.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      289.0,
+      276.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      982.0,
+      281.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      127.0,
+      423.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1131.0,
+      437.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      533.0,
+      233.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      747.0,
+      235.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      498.0,
+      319.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      769.0,
+      322.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    }
+   ],
+   "wall_errors_px": [
+    0.22,
+    2.46,
+    2.02,
+    -0.32,
+    -3.17,
+    1.11
+   ],
+   "H": [
+    [
+     1.0585085626522073,
+     0.04966009236405173,
+     -691.7345377326662
+    ],
+    [
+     0.022070076042162885,
+     -1.7235476571146904,
+     603.8057565241647
+    ],
+    [
+     -0.0001019896896740539,
+     0.011436626044115111,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 0.7638888888888888,
+   "centre_y": 275.0,
+   "lens_k_sd": null,
+   "inliers": 10,
+   "total_points": 10,
+   "median_error_in": 1.2285493259066054,
+   "max_error_in": 2.461251615603861,
+   "median_error_px": 3.265888570759194,
+   "max_error_px": 8.472221735737689,
+   "point_errors_in": [
+    2.291,
+    1.247,
+    2.461,
+    1.705,
+    0.616,
+    0.157,
+    1.004,
+    1.273,
+    1.21,
+    1.08
+   ],
+   "point_errors_px": [
+    5.26,
+    2.76,
+    8.47,
+    4.3,
+    2.32,
+    0.62,
+    2.46,
+    3.99,
+    3.43,
+    3.1
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USMOKSSWM2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       597.0,
+       294.0
+      ],
+      "projected": [
+       601.3,
+       286.9
+      ],
+      "err_px": 8.3,
+      "err_in_height": 1.38
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       668.0,
+       292.0
+      ],
+      "projected": [
+       666.5,
+       287.1
+      ],
+      "err_px": 5.1,
+      "err_in_height": 0.95
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       736.0,
+       294.0
+      ],
+      "projected": [
+       731.6,
+       287.3
+      ],
+      "err_px": 8.0,
+      "err_in_height": 1.3
+     }
+    ],
+    "max_err_px": 8.3,
+    "max_err_in_height": 1.38,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      167.0,
+      610.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      270.0,
+      534.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      91.0,
+      662.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      966.0,
+      468.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1090.0,
+      557.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1024.0,
+      510.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNHAQ1_2026-11-28_view1",
+   "day": "2026-11-28",
+   "view": "view1",
+   "plate": "ref_plates/CNHAQ1_2026-11-28_view1.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of CNHAQ1-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      437.0,
+      415.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      894.0,
+      417.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      129.0,
+      636.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1196.0,
+      635.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      559.0,
+      466.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      774.0,
+      468.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      524.0,
+      541.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      806.0,
+      540.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    }
+   ],
+   "wall_errors_px": [
+    1.8,
+    0.23,
+    -0.35,
+    -0.92,
+    0.08,
+    -0.75
+   ],
+   "H": [
+    [
+     -0.2114493246493439,
+     -0.00027501864178926017,
+     140.95382065280808
+    ],
+    [
+     -0.00041656724071539175,
+     0.5602175096021292,
+     -280.12894312914176
+    ],
+    [
+     1.4779580009543166e-05,
+     -0.004059668159202244,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 8,
+   "total_points": 8,
+   "median_error_in": 1.1657909634475376,
+   "max_error_in": 3.2002242164323627,
+   "median_error_px": 2.325964149251116,
+   "max_error_px": 3.8979847587715493,
+   "point_errors_in": [
+    1.612,
+    3.2,
+    0.239,
+    0.2,
+    2.527,
+    1.459,
+    0.624,
+    0.872
+   ],
+   "point_errors_px": [
+    1.22,
+    2.41,
+    0.77,
+    0.64,
+    3.9,
+    3.69,
+    2.64,
+    2.25
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNHAQ1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       540.0,
+       281.0
+      ],
+      "projected": [
+       546.0,
+       275.0
+      ],
+      "err_px": 8.5,
+      "err_in_height": 1.1
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       614.0,
+       280.0
+      ],
+      "projected": [
+       614.8,
+       275.3
+      ],
+      "err_px": 4.7,
+      "err_in_height": 0.86
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       688.0,
+       284.0
+      ],
+      "projected": [
+       683.4,
+       275.7
+      ],
+      "err_px": 9.5,
+      "err_in_height": 1.54
+     }
+    ],
+    "max_err_px": 9.5,
+    "max_err_in_height": 1.54,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      14.0,
+      660.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      150.0,
+      565.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      305.0,
+      461.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1156.0,
+      635.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      935.0,
+      467.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1050.0,
+      553.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNHAQ1_2026-11-28_view2",
+   "day": "2026-11-28",
+   "view": "view2",
+   "plate": "ref_plates/CNHAQ1_2026-11-28_view2.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of CNHAQ1-Q002.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      378.0,
+      411.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      860.0,
+      411.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      505.0,
+      463.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      729.0,
+      466.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      463.0,
+      543.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      762.0,
+      543.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      982.0,
+      554.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1068.0,
+      635.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      387.0,
+      433.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      354.0,
+      461.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      785.0,
+      411.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.96,
+    -0.68,
+    0.97,
+    0.7,
+    -0.25,
+    1.38
+   ],
+   "H": [
+    [
+     -0.2247210355810391,
+     -0.01486935302643853,
+     145.75341601054905
+    ],
+    [
+     0.0021964302558201624,
+     0.5993782849825718,
+     -300.8611556748372
+    ],
+    [
+     2.6697259747332305e-05,
+     -0.004318159401242268,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 11,
+   "total_points": 11,
+   "median_error_in": 0.6345530545598923,
+   "max_error_in": 3.2487773183748323,
+   "median_error_px": 1.840114473393137,
+   "max_error_px": 4.904097207188188,
+   "point_errors_in": [
+    1.852,
+    2.111,
+    3.249,
+    0.765,
+    0.57,
+    0.709,
+    0.15,
+    0.635,
+    0.409,
+    0.585,
+    0.232
+   ],
+   "point_errors_px": [
+    1.62,
+    1.65,
+    4.9,
+    1.84,
+    2.78,
+    4.05,
+    1.02,
+    2.48,
+    0.46,
+    1.84,
+    0.79
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNHAQ1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       555.0,
+       354.0
+      ],
+      "projected": [
+       561.4,
+       342.7
+      ],
+      "err_px": 13.0,
+      "err_in_height": 1.88
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       641.0,
+       353.0
+      ],
+      "projected": [
+       638.7,
+       342.6
+      ],
+      "err_px": 10.7,
+      "err_in_height": 1.75
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       721.0,
+       354.0
+      ],
+      "projected": [
+       716.0,
+       342.4
+      ],
+      "err_px": 12.7,
+      "err_in_height": 1.94
+     }
+    ],
+    "max_err_px": 13.0,
+    "max_err_in_height": 1.94,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      181.0,
+      688.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      222.0,
+      544.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      192.0,
+      649.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1069.0,
+      603.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1085.0,
+      630.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1023.0,
+      528.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USCALAESS2_2026-11-07_main",
+   "day": "2026-11-07",
+   "view": "main",
+   "plate": "ref_plates/USCALAESS2_2026-11-07_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USCALAESS2-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      232.0,
+      515.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      1017.0,
+      515.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      489.0,
+      572.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      486.0,
+      632.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      799.0,
+      631.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1023.0,
+      632.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1038.0,
+      671.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      284.0,
+      544.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      279.0,
+      574.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      888.0,
+      514.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.55,
+    -0.46,
+    0.17,
+    -0.5,
+    -0.9,
+    -0.72
+   ],
+   "H": [
+    [
+     0.44796730586840255,
+     -0.07136745413063274,
+     -242.673546364342
+    ],
+    [
+     -0.007761481655020873,
+     -1.978471793454512,
+     1197.2625215088344
+    ],
+    [
+     -5.341541279402972e-06,
+     0.0028063826445994897,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 10,
+   "total_points": 10,
+   "median_error_in": 1.317077371984524,
+   "max_error_in": 4.26304354633188,
+   "median_error_px": 3.3001367714500907,
+   "max_error_px": 5.459802712065713,
+   "point_errors_in": [
+    0.305,
+    2.146,
+    4.263,
+    1.197,
+    1.415,
+    2.508,
+    0.694,
+    0.475,
+    1.726,
+    1.219
+   ],
+   "point_errors_px": [
+    1.16,
+    3.48,
+    5.46,
+    3.76,
+    4.92,
+    3.94,
+    2.16,
+    0.87,
+    2.28,
+    3.12
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "USCALAESS2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       581.0,
+       157.0
+      ],
+      "projected": [
+       584.4,
+       149.4
+      ],
+      "err_px": 8.3,
+      "err_in_height": 1.51
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       650.0,
+       157.0
+      ],
+      "projected": [
+       646.4,
+       150.6
+      ],
+      "err_px": 7.3,
+      "err_in_height": 1.26
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       711.0,
+       158.0
+      ],
+      "projected": [
+       709.9,
+       151.9
+      ],
+      "err_px": 6.2,
+      "err_in_height": 1.2
+     }
+    ],
+    "max_err_px": 8.3,
+    "max_err_in_height": 1.51,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      519.0,
+      277.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      695.0,
+      285.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      248.0,
+      395.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      209.0,
+      418.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      1011.0,
+      426.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1009.0,
+      406.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1016.0,
+      487.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USMIBEQ_2026-11-07_main",
+   "day": "2026-11-07",
+   "view": "main",
+   "plate": "ref_plates/USMIBEQ_2026-11-07_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USMIBEQ-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      561.0,
+      331.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      784.0,
+      341.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      501.0,
+      383.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      755.0,
+      400.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      141.0,
+      457.0
+     ],
+     "field": [
+      -72.0,
+      -72.0
+     ],
+     "label": "near_L"
+    },
+    {
+     "img": [
+      1020.0,
+      531.0
+     ],
+     "field": [
+      72.0,
+      -72.0
+     ],
+     "label": "near_R"
+    },
+    {
+     "img": [
+      943.0,
+      468.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      269.0,
+      468.0
+     ],
+     "field": [
+      -49.0,
+      -70.0
+     ],
+     "label": "garden_near"
+    }
+   ],
+   "wall_errors_px": [
+    1.42,
+    1.87,
+    0.59,
+    0.1,
+    -0.77,
+    -1.47,
+    0.27
+   ],
+   "H": [
+    [
+     2.454868620617512,
+     1.9789724712802157,
+     -2311.591035215577
+    ],
+    [
+     0.48642722334323923,
+     -8.443968026195437,
+     2752.238055192544
+    ],
+    [
+     0.00045590736389246496,
+     0.02966901160858085,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 8,
+   "total_points": 8,
+   "median_error_in": 1.1448603999995632,
+   "max_error_in": 2.7022928391889764,
+   "median_error_px": 2.6619934713538513,
+   "max_error_px": 4.632988355347439,
+   "point_errors_in": [
+    1.395,
+    2.702,
+    1.133,
+    0.51,
+    1.157,
+    0.325,
+    0.926,
+    1.391
+   ],
+   "point_errors_px": [
+    1.68,
+    4.63,
+    3.93,
+    2.62,
+    2.36,
+    1.5,
+    2.71,
+    2.87
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USMIBEQ"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "pivot_left",
+      "xyz_in": [
+       -12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       538.0,
+       357.0
+      ],
+      "projected": [
+       537.4,
+       348.0
+      ],
+      "err_px": 9.0,
+      "err_in_height": 2.06
+     },
+     {
+      "label": "pivot_mid",
+      "xyz_in": [
+       0.0,
+       0.0,
+       43.95
+      ],
+      "img": [
+       600.0,
+       360.0
+      ],
+      "projected": [
+       592.4,
+       351.5
+      ],
+      "err_px": 11.4,
+      "err_in_height": 1.92
+     },
+     {
+      "label": "pivot_right",
+      "xyz_in": [
+       12.75,
+       0.0,
+       43.95
+      ],
+      "img": [
+       651.0,
+       362.0
+      ],
+      "projected": [
+       648.7,
+       355.1
+      ],
+      "err_px": 7.3,
+      "err_in_height": 1.55
+     }
+    ],
+    "max_err_px": 11.4,
+    "max_err_in_height": 2.06,
+    "note": "axle (HIVE pivot) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      578.0,
+      430.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      784.0,
+      448.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      241.0,
+      566.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      340.0,
+      488.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      389.0,
+      451.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    }
+   ],
+   "name": "USMITEQ_2026-11-21_view1",
+   "day": "2026-11-21",
+   "view": "view1",
+   "plate": "ref_plates/USMITEQ_2026-11-21_view1.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USMITEQ-Q003.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      433.0,
+      418.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      525.0,
+      499.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      731.0,
+      520.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      462.0,
+      563.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      682.0,
+      586.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      476.0,
+      453.0
+     ],
+     "field": [
+      -48.0,
+      48.0
+     ],
+     "label": "m48_p48"
+    },
+    {
+     "img": [
+      399.0,
+      521.0
+     ],
+     "field": [
+      -48.0,
+      0.0
+     ],
+     "label": "m48_0"
+    },
+    {
+     "img": [
+      157.0,
+      630.0
+     ],
+     "field": [
+      -72.0,
+      -72.0
+     ],
+     "label": "near_L"
+    },
+    {
+     "img": [
+      480.0,
+      669.0
+     ],
+     "field": [
+      0.0,
+      -72.0
+     ],
+     "label": "near_0"
+    },
+    {
+     "img": [
+      435.0,
+      449.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      398.0,
+      480.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    }
+   ],
+   "wall_errors_px": [
+    -0.09,
+    1.33,
+    1.15,
+    -0.1,
+    0.55
+   ],
+   "H": [
+    [
+     0.7644269032856892,
+     0.6991686496248589,
+     -835.6047003964934
+    ],
+    [
+     0.21121065235238007,
+     -2.0478884740967094,
+     979.5955794456041
+    ],
+    [
+     0.0002894706241113216,
+     0.0044195544361436455,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 11,
+   "total_points": 11,
+   "median_error_in": 1.1185223811605902,
+   "max_error_in": 1.476109033341354,
+   "median_error_px": 2.647255647902213,
+   "max_error_px": 4.3522992174558395,
+   "point_errors_in": [
+    0.657,
+    1.186,
+    0.21,
+    1.464,
+    0.847,
+    1.476,
+    1.119,
+    0.466,
+    1.44,
+    1.373,
+    0.668
+   ],
+   "point_errors_px": [
+    2.44,
+    2.12,
+    0.38,
+    2.98,
+    1.91,
+    4.35,
+    4.3,
+    0.99,
+    3.55,
+    3.21,
+    2.65
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "USMITEQ"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -4.297,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       630.0,
+       94.0
+      ],
+      "projected": [
+       630.1,
+       104.1
+      ],
+      "err_px": 10.1,
+      "err_in_height": 1.75
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       0.497,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       659.0,
+       93.0
+      ],
+      "projected": [
+       659.0,
+       103.9
+      ],
+      "err_px": 10.9,
+      "err_in_height": 1.9
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       5.457,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       689.0,
+       93.0
+      ],
+      "projected": [
+       689.0,
+       103.8
+      ],
+      "err_px": 10.8,
+      "err_in_height": 1.88
+     }
+    ],
+    "max_err_px": 10.9,
+    "max_err_in_height": 1.9,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      659.0,
+      159.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      471.0,
+      160.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      214.0,
+      439.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      165.0,
+      529.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1011.0,
+      281.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1158.0,
+      535.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USMIWMM1_2026-11-06_main",
+   "day": "2026-11-06",
+   "view": "main",
+   "plate": "ref_plates/USMIWMM1_2026-11-06_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USMIWMM1-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      374.0,
+      161.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      943.0,
+      159.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      779.0,
+      259.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      510.0,
+      372.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      800.0,
+      373.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1012.0,
+      389.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1056.0,
+      480.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      395.0,
+      202.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      373.0,
+      251.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      853.0,
+      165.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.57,
+    -0.09,
+    0.15,
+    0.71,
+    -2.03,
+    2.26
+   ],
+   "H": [
+    [
+     0.38305946924477396,
+     0.002024905431446847,
+     -251.98231686046034
+    ],
+    [
+     0.000296838698042799,
+     -0.7182371411447456,
+     223.37545981170706
+    ],
+    [
+     5.523777200150665e-05,
+     0.003197200188628986,
+     1.0
+    ]
+   ],
+   "lens_k": -0.0681,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": 0.015,
+   "inliers": 10,
+   "total_points": 10,
+   "median_error_in": 0.631886011710107,
+   "max_error_in": 1.6495252393554343,
+   "median_error_px": 1.7389426102330598,
+   "max_error_px": 3.255896796799209,
+   "point_errors_in": [
+    0.692,
+    1.029,
+    0.971,
+    0.572,
+    0.35,
+    0.275,
+    0.131,
+    0.736,
+    0.496,
+    1.65
+   ],
+   "point_errors_px": [
+    1.33,
+    1.82,
+    2.87,
+    3.26,
+    1.33,
+    1.65,
+    0.79,
+    1.33,
+    2.04,
+    2.62
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USMIWMM1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -6.184,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       633.0,
+       191.0
+      ],
+      "projected": [
+       633.3,
+       202.8
+      ],
+      "err_px": 11.8,
+      "err_in_height": 2.22
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       0.153,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       670.0,
+       190.0
+      ],
+      "projected": [
+       670.3,
+       201.9
+      ],
+      "err_px": 11.9,
+      "err_in_height": 2.23
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       6.133,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       705.0,
+       189.0
+      ],
+      "projected": [
+       705.3,
+       201.0
+      ],
+      "err_px": 12.1,
+      "err_in_height": 2.26
+     }
+    ],
+    "max_err_px": 12.1,
+    "max_err_in_height": 2.26,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      518.0,
+      226.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      832.0,
+      219.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      237.0,
+      550.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      312.0,
+      390.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      364.0,
+      280.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1134.0,
+      549.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1023.0,
+      334.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      986.0,
+      260.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USOREUN_2026-10-31_main",
+   "day": "2026-10-31",
+   "view": "main",
+   "plate": "ref_plates/USOREUN_2026-10-31_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USOREUN-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      388.0,
+      229.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      964.0,
+      216.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      552.0,
+      342.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      794.0,
+      340.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      535.0,
+      459.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      815.0,
+      455.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1030.0,
+      469.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      411.0,
+      276.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      389.0,
+      331.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      869.0,
+      222.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    -0.78,
+    -0.35,
+    0.35,
+    0.28,
+    0.63,
+    -0.56,
+    -0.85,
+    0.13
+   ],
+   "H": [
+    [
+     0.4424040886723576,
+     -0.0049319982389205074,
+     -296.02375251848906
+    ],
+    [
+     -0.012433910725424175,
+     -0.7500777570391377,
+     303.27166685943206
+    ],
+    [
+     0.0001452630427528011,
+     0.0030197679173808722,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 10,
+   "total_points": 10,
+   "median_error_in": 0.4604338832133035,
+   "max_error_in": 1.585599407797441,
+   "median_error_px": 1.5039452826783868,
+   "max_error_px": 4.60100188583845,
+   "point_errors_in": [
+    0.516,
+    0.228,
+    0.843,
+    1.586,
+    0.301,
+    0.306,
+    0.681,
+    0.643,
+    0.125,
+    0.405
+   ],
+   "point_errors_px": [
+    1.48,
+    0.71,
+    3.46,
+    4.6,
+    1.5,
+    1.5,
+    2.46,
+    1.42,
+    0.5,
+    1.68
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USOREUN"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -6.911,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       624.0,
+       108.0
+      ],
+      "projected": [
+       624.1,
+       115.1
+      ],
+      "err_px": 7.1,
+      "err_in_height": 1.53
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -0.841,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       665.0,
+       106.0
+      ],
+      "projected": [
+       665.2,
+       114.4
+      ],
+      "err_px": 8.4,
+      "err_in_height": 1.81
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       9.881,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       738.0,
+       105.0
+      ],
+      "projected": [
+       738.1,
+       113.1
+      ],
+      "err_px": 8.1,
+      "err_in_height": 1.73
+     }
+    ],
+    "max_err_px": 8.4,
+    "max_err_in_height": 1.81,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      540.0,
+      115.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      822.0,
+      109.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      123.0,
+      532.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      312.0,
+      212.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      250.0,
+      316.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1024.0,
+      159.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1256.0,
+      533.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1144.0,
+      348.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USRINKS_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/USRINKS_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USRINKS-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      369.0,
+      117.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      991.0,
+      108.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      274.0,
+      273.0
+     ],
+     "field": [
+      -72.0,
+      0.0
+     ],
+     "label": "L_0"
+    },
+    {
+     "img": [
+      1091.0,
+      264.0
+     ],
+     "field": [
+      72.0,
+      0.0
+     ],
+     "label": "R_0"
+    },
+    {
+     "img": [
+      172.0,
+      449.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1205.0,
+      442.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      542.0,
+      224.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      809.0,
+      217.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      522.0,
+      333.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      835.0,
+      331.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      337.0,
+      446.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      675.0,
+      444.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      1027.0,
+      444.0
+     ],
+     "field": [
+      48.0,
+      -48.0
+     ],
+     "label": "p48_m48"
+    },
+    {
+     "img": [
+      1068.0,
+      345.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1119.0,
+      442.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      397.0,
+      159.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      371.0,
+      211.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      888.0,
+      111.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.71,
+    -0.23,
+    1.55,
+    -0.8,
+    -0.53,
+    0.09,
+    -3.04,
+    0.84
+   ],
+   "H": [
+    [
+     0.31907219963491923,
+     -0.0002188838409773392,
+     -215.71765560950743
+    ],
+    [
+     -0.0071463240025325765,
+     -0.47778292908299624,
+     173.83848610149158
+    ],
+    [
+     0.00010535321845718454,
+     0.002079629060157933,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 0.7638888888888888,
+   "centre_y": 275.0,
+   "lens_k_sd": null,
+   "inliers": 18,
+   "total_points": 18,
+   "median_error_in": 0.49114425464725664,
+   "max_error_in": 1.8390481443701296,
+   "median_error_px": 2.1622986224408125,
+   "max_error_px": 7.044192627682064,
+   "point_errors_in": [
+    0.297,
+    1.072,
+    0.774,
+    0.526,
+    0.341,
+    0.456,
+    1.839,
+    0.569,
+    0.382,
+    0.746,
+    0.252,
+    0.386,
+    0.271,
+    0.351,
+    0.229,
+    1.177,
+    0.663,
+    0.633
+   ],
+   "point_errors_px": [
+    0.74,
+    1.83,
+    2.22,
+    1.47,
+    1.39,
+    2.33,
+    7.04,
+    2.97,
+    2.32,
+    4.69,
+    1.13,
+    2.1,
+    1.99,
+    1.79,
+    1.14,
+    4.23,
+    2.96,
+    2.76
+   ],
+   "overlay_band": [
+    545,
+    720
+   ],
+   "events": [
+    "USRINKS"
+   ],
+   "layout_note": "clicks and acceptance by Allen with layout full on 2026-12-03; layout changed to fit550 by Claude the same day from the same clicks (docs/measurements/2026-12-02-s0b-refs.md); the check picture is the fit550 one, not yet seen by Allen"
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -2.168,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       618.0,
+       187.0
+      ],
+      "projected": [
+       618.0,
+       191.9
+      ],
+      "err_px": 4.9,
+      "err_in_height": 0.85
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       1.619,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       640.0,
+       186.0
+      ],
+      "projected": [
+       640.0,
+       191.8
+      ],
+      "err_px": 5.8,
+      "err_in_height": 1.02
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       6.961,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       671.0,
+       186.0
+      ],
+      "projected": [
+       671.0,
+       191.8
+      ],
+      "err_px": 5.8,
+      "err_in_height": 1.01
+     }
+    ],
+    "max_err_px": 5.8,
+    "max_err_in_height": 1.02,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      544.0,
+      345.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      726.0,
+      344.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      230.0,
+      423.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      262.0,
+      385.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      197.0,
+      466.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1132.0,
+      525.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1000.0,
+      395.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1056.0,
+      448.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USWIR30H_unknown_main",
+   "day": "unknown",
+   "view": "main",
+   "plate": "ref_plates/USWIR30H_unknown_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "median plate of USWIR30H-Q001u.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      295.0,
+      345.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      948.0,
+      344.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      494.0,
+      401.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      760.0,
+      397.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      483.0,
+      452.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      783.0,
+      449.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1145.0,
+      537.0
+     ],
+     "field": [
+      72.0,
+      -72.0
+     ],
+     "label": "near_R"
+    },
+    {
+     "img": [
+      997.0,
+      453.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      328.0,
+      369.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      311.0,
+      394.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      844.0,
+      345.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    },
+    {
+     "img": [
+      297.0,
+      542.0
+     ],
+     "field": [
+      -49.0,
+      -70.0
+     ],
+     "label": "garden_near"
+    }
+   ],
+   "wall_errors_px": [
+    0.4,
+    0.12,
+    -1.64,
+    -0.32,
+    -0.87,
+    -0.76,
+    -0.24,
+    0.78
+   ],
+   "H": [
+    [
+     29.434934208736433,
+     -3.5208513500318523,
+     -17056.031129333274
+    ],
+    [
+     -0.6140168826234568,
+     -123.98878902769336,
+     52846.58013815201
+    ],
+    [
+     -0.0002680318565056283,
+     0.39208546704238506,
+     1.0
+    ]
+   ],
+   "lens_k": -0.0661,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": 0.0112,
+   "inliers": 12,
+   "total_points": 12,
+   "median_error_in": 0.5715586959500916,
+   "max_error_in": 1.7502114989959359,
+   "median_error_px": 1.6642162091811914,
+   "max_error_px": 2.5805658607363506,
+   "point_errors_in": [
+    0.977,
+    0.881,
+    1.75,
+    0.713,
+    0.53,
+    0.589,
+    0.306,
+    1.078,
+    0.372,
+    0.554,
+    0.492,
+    0.294
+   ],
+   "point_errors_px": [
+    1.38,
+    1.67,
+    2.58,
+    1.71,
+    1.88,
+    1.59,
+    0.79,
+    2.28,
+    1.05,
+    0.8,
+    1.92,
+    1.66
+   ],
+   "overlay_band": [
+    548,
+    720
+   ],
+   "events": [
+    "USWIR30H"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -9.282,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       595.0,
+       303.0
+      ],
+      "projected": [
+       595.2,
+       311.9
+      ],
+      "err_px": 8.9,
+      "err_in_height": 1.88
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -0.013,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       639.0,
+       302.0
+      ],
+      "projected": [
+       639.1,
+       311.1
+      ],
+      "err_px": 9.1,
+      "err_in_height": 1.92
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       8.389,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       679.0,
+       301.0
+      ],
+      "projected": [
+       679.2,
+       310.4
+      ],
+      "err_px": 9.4,
+      "err_in_height": 1.97
+     }
+    ],
+    "max_err_px": 9.4,
+    "max_err_in_height": 1.97,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      589.0,
+      418.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      739.0,
+      416.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      40.0,
+      707.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      325.0,
+      498.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1246.0,
+      715.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      964.0,
+      484.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNSHQ1_2026-11-14_fieldA",
+   "day": "2026-11-14",
+   "view": "fieldA",
+   "plate": "ref_plates/CNSHQ1_2026-11-14_fieldA.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "reference plate CNSHQ1_Q007.png of the old project (re-marked from scratch)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      433.0,
+      419.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      881.0,
+      414.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      544.0,
+      473.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      750.0,
+      469.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      509.0,
+      535.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      772.0,
+      533.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      322.0,
+      604.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      631.0,
+      603.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      971.0,
+      541.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1035.0,
+      610.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      443.0,
+      439.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      414.0,
+      465.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      806.0,
+      418.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    },
+    {
+     "img": [
+      226.0,
+      703.0
+     ],
+     "field": [
+      -49.0,
+      -70.0
+     ],
+     "label": "garden_near"
+    }
+   ],
+   "wall_errors_px": [
+    -0.1,
+    -0.29,
+    1.69,
+    -0.23,
+    1.26,
+    0.19
+   ],
+   "H": [
+    [
+     -0.21307757152186757,
+     -0.02560055052226059,
+     149.89300648367723
+    ],
+    [
+     0.00439903145112361,
+     0.5982889376705738,
+     -300.04323664616345
+    ],
+    [
+     -8.49718513635459e-05,
+     -0.0038436626321632166,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 14,
+   "total_points": 14,
+   "median_error_in": 1.1531515825411613,
+   "max_error_in": 2.578161295072648,
+   "median_error_px": 3.06387452238798,
+   "max_error_px": 5.654621901864085,
+   "point_errors_in": [
+    1.393,
+    1.041,
+    2.578,
+    1.015,
+    0.931,
+    0.788,
+    1.688,
+    1.695,
+    0.486,
+    1.265,
+    1.391,
+    0.509,
+    1.482,
+    0.707
+   ],
+   "point_errors_px": [
+    0.97,
+    1.63,
+    5.27,
+    2.9,
+    3.86,
+    3.75,
+    4.86,
+    5.65,
+    1.66,
+    3.96,
+    1.91,
+    1.62,
+    2.04,
+    3.23
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNSHQ1",
+    "CNSHQ2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -8.67,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       651.0,
+       298.0
+      ],
+      "projected": [
+       651.1,
+       304.4
+      ],
+      "err_px": 6.4,
+      "err_in_height": 1.36
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       1.122,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       697.0,
+       298.0
+      ],
+      "projected": [
+       697.0,
+       304.0
+      ],
+      "err_px": 6.0,
+      "err_in_height": 1.29
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       9.639,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       737.0,
+       296.0
+      ],
+      "projected": [
+       737.1,
+       303.7
+      ],
+      "err_px": 7.7,
+      "err_in_height": 1.64
+     }
+    ],
+    "max_err_px": 7.7,
+    "max_err_in_height": 1.64,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      624.0,
+      408.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      792.0,
+      408.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      119.0,
+      694.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      387.0,
+      478.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1241.0,
+      645.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      974.0,
+      457.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNSHQ1_2026-11-14_fieldB",
+   "day": "2026-11-14",
+   "view": "fieldB",
+   "plate": "ref_plates/CNSHQ1_2026-11-14_fieldB.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "reference plate CNSHQ1_Q008.png of the old project (re-marked from scratch)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      469.0,
+      408.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      901.0,
+      407.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      235.0,
+      601.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      1176.0,
+      597.0
+     ],
+     "field": [
+      72.0,
+      -48.0
+     ],
+     "label": "R_m48"
+    },
+    {
+     "img": [
+      589.0,
+      460.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      791.0,
+      458.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      568.0,
+      523.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      824.0,
+      522.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      393.0,
+      601.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      707.0,
+      705.0
+     ],
+     "field": [
+      0.0,
+      -72.0
+     ],
+     "label": "near_0"
+    },
+    {
+     "img": [
+      1023.0,
+      531.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1103.0,
+      601.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      482.0,
+      427.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      459.0,
+      454.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      832.0,
+      410.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    },
+    {
+     "img": [
+      310.0,
+      697.0
+     ],
+     "field": [
+      -49.0,
+      -70.0
+     ],
+     "label": "garden_near"
+    }
+   ],
+   "wall_errors_px": [
+    -0.44,
+    0.44,
+    -2.01,
+    0.92,
+    -0.43,
+    -0.16
+   ],
+   "H": [
+    [
+     -0.2182215053255004,
+     0.01870771312833901,
+     141.8772985394628
+    ],
+    [
+     0.0020768819969706016,
+     0.604394335616753,
+     -295.43412808918276
+    ],
+    [
+     -3.654135601621243e-05,
+     -0.004000129726795319,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 16,
+   "total_points": 16,
+   "median_error_in": 0.76134697544079,
+   "max_error_in": 2.663683913669591,
+   "median_error_px": 2.4097231819669225,
+   "max_error_px": 4.524948778981752,
+   "point_errors_in": [
+    1.852,
+    0.703,
+    0.356,
+    0.711,
+    1.013,
+    1.047,
+    0.231,
+    0.464,
+    0.637,
+    0.597,
+    0.873,
+    1.094,
+    2.664,
+    0.811,
+    1.979,
+    0.578
+   ],
+   "point_errors_px": [
+    1.31,
+    2.11,
+    2.34,
+    2.12,
+    3.37,
+    3.87,
+    1.05,
+    2.38,
+    2.62,
+    4.52,
+    1.78,
+    4.07,
+    2.44,
+    2.29,
+    2.96,
+    3.24
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNSHQ1",
+    "CNSHQ2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -9.575,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       594.0,
+       289.0
+      ],
+      "projected": [
+       594.2,
+       297.2
+      ],
+      "err_px": 8.2,
+      "err_in_height": 1.61
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -0.102,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       642.0,
+       287.0
+      ],
+      "projected": [
+       642.2,
+       296.1
+      ],
+      "err_px": 9.1,
+      "err_in_height": 1.79
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       7.778,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       682.0,
+       285.0
+      ],
+      "projected": [
+       682.2,
+       295.2
+      ],
+      "err_px": 10.2,
+      "err_in_height": 2.0
+     }
+    ],
+    "max_err_px": 10.2,
+    "max_err_in_height": 2.0,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      559.0,
+      407.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      750.0,
+      403.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      25.0,
+      710.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      295.0,
+      507.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1273.0,
+      709.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1063.0,
+      539.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNSHQ2_2026-11-15_fieldA",
+   "day": "2026-11-15",
+   "view": "fieldA",
+   "plate": "ref_plates/CNSHQ2_2026-11-15_fieldA.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "reference plate CNSHQ2_Q023.png of the old project (re-marked from scratch)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      427.0,
+      409.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      889.0,
+      399.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      547.0,
+      463.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      760.0,
+      459.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      507.0,
+      533.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      783.0,
+      530.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      995.0,
+      539.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1071.0,
+      615.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      435.0,
+      431.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      405.0,
+      458.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      814.0,
+      404.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.71,
+    0.43,
+    0.73,
+    -0.38,
+    0.62,
+    1.04
+   ],
+   "H": [
+    [
+     -0.2307474529402286,
+     -0.020866174016575763,
+     159.93787939875372
+    ],
+    [
+     0.010421959135704609,
+     0.6087093254755149,
+     -306.1905562083607
+    ],
+    [
+     -0.0001004803604636615,
+     -0.004136618922713251,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 11,
+   "total_points": 11,
+   "median_error_in": 0.31454817626697734,
+   "max_error_in": 1.4418583975441834,
+   "median_error_px": 1.5055134252538964,
+   "max_error_px": 3.954026076256009,
+   "point_errors_in": [
+    0.176,
+    1.111,
+    0.254,
+    0.925,
+    0.957,
+    0.315,
+    0.274,
+    0.688,
+    0.185,
+    0.314,
+    1.442
+   ],
+   "point_errors_px": [
+    0.15,
+    0.87,
+    0.58,
+    3.95,
+    2.95,
+    1.51,
+    1.6,
+    2.37,
+    0.58,
+    1.05,
+    2.0
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNSHQ2",
+    "CNSHQ1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -10.2,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       581.0,
+       309.0
+      ],
+      "projected": [
+       580.7,
+       315.9
+      ],
+      "err_px": 6.9,
+      "err_in_height": 1.41
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       0.204,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       632.0,
+       310.0
+      ],
+      "projected": [
+       631.7,
+       317.8
+      ],
+      "err_px": 7.8,
+      "err_in_height": 1.6
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       10.06,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       680.0,
+       313.0
+      ],
+      "projected": [
+       679.8,
+       319.6
+      ],
+      "err_px": 6.6,
+      "err_in_height": 1.35
+     }
+    ],
+    "max_err_px": 7.8,
+    "max_err_in_height": 1.6,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      549.0,
+      421.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      714.0,
+      426.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      2.0,
+      684.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      249.0,
+      522.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      362.0,
+      447.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1186.0,
+      718.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      990.0,
+      549.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      903.0,
+      470.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNSHQ2_2026-11-15_fieldB",
+   "day": "2026-11-15",
+   "view": "fieldB",
+   "plate": "ref_plates/CNSHQ2_2026-11-15_fieldB.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-03",
+   "plate_source": "reference plate CNSHQ2_Q012.png of the old project (re-marked from scratch)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      413.0,
+      416.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      854.0,
+      430.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      527.0,
+      475.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      732.0,
+      481.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      484.0,
+      543.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      755.0,
+      550.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      268.0,
+      626.0
+     ],
+     "field": [
+      -48.0,
+      -48.0
+     ],
+     "label": "m48_m48"
+    },
+    {
+     "img": [
+      956.0,
+      567.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1028.0,
+      645.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      419.0,
+      437.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      386.0,
+      464.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      785.0,
+      431.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    0.63,
+    0.22,
+    0.99,
+    0.03,
+    -1.16,
+    -0.03,
+    -0.98,
+    1.61
+   ],
+   "H": [
+    [
+     -0.23338905676298324,
+     -0.028375862625363686,
+     160.30092318575632
+    ],
+    [
+     -0.018032741101170917,
+     0.6140036843666851,
+     -300.2923562734311
+    ],
+    [
+     0.00017035941238150015,
+     -0.0043220498796191,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 12,
+   "total_points": 12,
+   "median_error_in": 0.6487828044636574,
+   "max_error_in": 1.8589250491212534,
+   "median_error_px": 1.31537251656968,
+   "max_error_px": 2.8048305063937518,
+   "point_errors_in": [
+    0.4,
+    0.5,
+    0.638,
+    0.764,
+    0.558,
+    0.66,
+    0.323,
+    0.781,
+    0.464,
+    0.915,
+    0.767,
+    1.859
+   ],
+   "point_errors_px": [
+    1.1,
+    1.02,
+    1.02,
+    2.8,
+    2.64,
+    2.56,
+    1.11,
+    1.89,
+    1.52,
+    0.86,
+    0.93,
+    1.93
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNSHQ2",
+    "CNSHQ1"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -11.067,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       610.0,
+       287.0
+      ],
+      "projected": [
+       609.9,
+       296.5
+      ],
+      "err_px": 9.5,
+      "err_in_height": 1.87
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -2.767,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       652.0,
+       287.0
+      ],
+      "projected": [
+       652.0,
+       296.7
+      ],
+      "err_px": 9.7,
+      "err_in_height": 1.9
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       10.251,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       718.0,
+       287.0
+      ],
+      "projected": [
+       717.9,
+       296.9
+      ],
+      "err_px": 9.9,
+      "err_in_height": 1.95
+     }
+    ],
+    "max_err_px": 9.9,
+    "max_err_in_height": 1.95,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      601.0,
+      408.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      754.0,
+      409.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      33.0,
+      699.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      213.0,
+      569.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      341.0,
+      478.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1276.0,
+      688.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      988.0,
+      478.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      934.0,
+      440.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNHAQ2_2026-11-29_view1",
+   "day": "2026-11-29",
+   "view": "view1",
+   "plate": "ref_plates/CNHAQ2_2026-11-29_view1.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-04",
+   "plate_source": "median plate of CNHAQ2-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      440.0,
+      408.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      894.0,
+      410.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      559.0,
+      466.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      773.0,
+      466.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      526.0,
+      531.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      805.0,
+      531.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1019.0,
+      545.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1106.0,
+      626.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      448.0,
+      428.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      418.0,
+      455.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      818.0,
+      411.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    -0.53,
+    -0.16,
+    0.6,
+    -0.35,
+    0.15,
+    0.11,
+    0.69,
+    -0.31
+   ],
+   "H": [
+    [
+     -0.21388525620746046,
+     -0.0008592049470112156,
+     142.70717251879023
+    ],
+    [
+     -0.0025960225549275014,
+     0.5755863198348202,
+     -282.1408433231387
+    ],
+    [
+     1.389786536068745e-05,
+     -0.0041189621190746446,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 11,
+   "total_points": 11,
+   "median_error_in": 1.1358073896049599,
+   "max_error_in": 2.6262266903803635,
+   "median_error_px": 2.6204308242212897,
+   "max_error_px": 4.730665993592217,
+   "point_errors_in": [
+    0.492,
+    0.41,
+    2.626,
+    2.044,
+    0.866,
+    1.461,
+    1.136,
+    0.914,
+    1.418,
+    0.094,
+    1.16
+   ],
+   "point_errors_px": [
+    1.28,
+    1.14,
+    4.51,
+    4.73,
+    2.52,
+    3.93,
+    2.62,
+    3.04,
+    1.32,
+    0.37,
+    3.69
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNHAQ2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -11.131,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       587.0,
+       285.0
+      ],
+      "projected": [
+       587.0,
+       295.6
+      ],
+      "err_px": 10.6,
+      "err_in_height": 1.95
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -3.94,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       626.0,
+       285.0
+      ],
+      "projected": [
+       626.0,
+       295.6
+      ],
+      "err_px": 10.6,
+      "err_in_height": 1.95
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       9.613,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       699.0,
+       285.0
+      ],
+      "projected": [
+       699.0,
+       295.5
+      ],
+      "err_px": 10.5,
+      "err_in_height": 1.95
+     }
+    ],
+    "max_err_px": 10.6,
+    "max_err_in_height": 1.95,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      575.0,
+      414.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      714.0,
+      414.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      48.0,
+      678.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      251.0,
+      525.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1251.0,
+      671.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1008.0,
+      500.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "CNHAQ2_2026-11-29_view2",
+   "day": "2026-11-29",
+   "view": "view2",
+   "plate": "ref_plates/CNHAQ2_2026-11-29_view2.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-04",
+   "plate_source": "median plate of CNHAQ2-Q002.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      400.0,
+      415.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      881.0,
+      413.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      533.0,
+      477.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      756.0,
+      471.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      500.0,
+      548.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      798.0,
+      546.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1021.0,
+      555.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1115.0,
+      636.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      411.0,
+      438.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      379.0,
+      468.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      806.0,
+      415.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    -0.6,
+    0.33,
+    0.65,
+    -0.88,
+    -0.08,
+    0.96
+   ],
+   "H": [
+    [
+     -0.21688569082023476,
+     0.01038238040208805,
+     135.17214382547465
+    ],
+    [
+     0.006463620194587166,
+     0.5769242128983627,
+     -295.35252955940695
+    ],
+    [
+     8.245271514651663e-06,
+     -0.004180291733976343,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 11,
+   "total_points": 11,
+   "median_error_in": 0.5947953909945961,
+   "max_error_in": 2.5853715512461735,
+   "median_error_px": 1.354527758442811,
+   "max_error_px": 4.347519136033525,
+   "point_errors_in": [
+    0.924,
+    0.594,
+    2.585,
+    0.101,
+    0.922,
+    0.535,
+    0.651,
+    0.43,
+    0.846,
+    0.579,
+    0.595
+   ],
+   "point_errors_px": [
+    1.09,
+    0.46,
+    4.35,
+    0.45,
+    2.78,
+    3.08,
+    1.55,
+    1.66,
+    1.06,
+    0.98,
+    1.35
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "CNHAQ2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -11.003,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       568.0,
+       344.0
+      ],
+      "projected": [
+       567.9,
+       353.0
+      ],
+      "err_px": 9.0,
+      "err_in_height": 1.51
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -1.097,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       628.0,
+       345.0
+      ],
+      "projected": [
+       628.0,
+       353.2
+      ],
+      "err_px": 8.2,
+      "err_in_height": 1.38
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       8.313,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       685.0,
+       344.0
+      ],
+      "projected": [
+       684.9,
+       353.4
+      ],
+      "err_px": 9.4,
+      "err_in_height": 1.59
+     }
+    ],
+    "max_err_px": 9.4,
+    "max_err_in_height": 1.59,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      544.0,
+      493.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      812.0,
+      495.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      159.0,
+      719.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      171.0,
+      678.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      218.0,
+      533.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1117.0,
+      715.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1053.0,
+      577.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1019.0,
+      509.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USCALAESS3_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/USCALAESS3_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-04",
+   "plate_source": "median plate of USCALAESS3-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      233.0,
+      495.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      1013.0,
+      495.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      175.0,
+      678.0
+     ],
+     "field": [
+      -72.0,
+      -48.0
+     ],
+     "label": "L_m48"
+    },
+    {
+     "img": [
+      485.0,
+      559.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      773.0,
+      562.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      478.0,
+      622.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      788.0,
+      622.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      648.0,
+      710.0
+     ],
+     "field": [
+      0.0,
+      -72.0
+     ],
+     "label": "near_0"
+    },
+    {
+     "img": [
+      1014.0,
+      633.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1029.0,
+      675.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      285.0,
+      526.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      276.0,
+      557.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      885.0,
+      497.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    -0.53,
+    1.02,
+    -0.16,
+    -1.26,
+    -0.81,
+    -3.41,
+    0.76,
+    0.61
+   ],
+   "H": [
+    [
+     0.37678444549634077,
+     -0.03421681657719012,
+     -218.01144985100183
+    ],
+    [
+     0.0004430395707789781,
+     -1.4761017828130392,
+     875.2124879595509
+    ],
+    [
+     -3.170073038230523e-05,
+     0.0021442408013540633,
+     1.0
+    ]
+   ],
+   "lens_k": 0.0,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": null,
+   "inliers": 13,
+   "total_points": 13,
+   "median_error_in": 1.3225377533861449,
+   "max_error_in": 3.5626507048134766,
+   "median_error_px": 2.385251589400178,
+   "max_error_px": 7.240069232583711,
+   "point_errors_in": [
+    1.619,
+    0.631,
+    3.289,
+    3.563,
+    1.614,
+    1.323,
+    1.059,
+    3.127,
+    0.787,
+    2.501,
+    0.87,
+    0.215,
+    0.761
+   ],
+   "point_errors_px": [
+    2.39,
+    2.11,
+    5.87,
+    5.18,
+    2.34,
+    5.13,
+    1.93,
+    7.24,
+    2.34,
+    4.37,
+    1.76,
+    0.64,
+    3.6
+   ],
+   "overlay_band": [
+    0,
+    170
+   ],
+   "events": [
+    "USCALAESS3"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -10.748,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       590.0,
+       109.0
+      ],
+      "projected": [
+       590.1,
+       117.3
+      ],
+      "err_px": 8.3,
+      "err_in_height": 1.5
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -0.497,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       651.0,
+       108.0
+      ],
+      "projected": [
+       651.1,
+       116.6
+      ],
+      "err_px": 8.6,
+      "err_in_height": 1.55
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       10.417,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       716.0,
+       108.0
+      ],
+      "projected": [
+       716.0,
+       116.2
+      ],
+      "err_px": 8.2,
+      "err_in_height": 1.49
+     }
+    ],
+    "max_err_px": 8.6,
+    "max_err_in_height": 1.55,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      483.0,
+      156.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      802.0,
+      154.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      186.0,
+      541.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      297.0,
+      305.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1128.0,
+      524.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1019.0,
+      315.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      956.0,
+      201.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USMIWMM2_2026-11-07_main",
+   "day": "2026-11-07",
+   "view": "main",
+   "plate": "ref_plates/USMIWMM2_2026-11-07_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-04",
+   "plate_source": "median plate of USMIWMM2-Q006.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      371.0,
+      158.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      929.0,
+      153.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      532.0,
+      266.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      775.0,
+      266.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      513.0,
+      378.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      796.0,
+      377.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      1000.0,
+      390.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      394.0,
+      201.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      372.0,
+      255.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      842.0,
+      159.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    }
+   ],
+   "wall_errors_px": [
+    -0.66,
+    0.29,
+    0.55,
+    -0.04,
+    0.86,
+    0.21,
+    0.24
+   ],
+   "H": [
+    [
+     0.3607891420814455,
+     -0.008448848998876761,
+     -233.3648783773301
+    ],
+    [
+     -0.005369115814977749,
+     -0.6345350686140685,
+     203.4216825789632
+    ],
+    [
+     3.637748389272823e-05,
+     0.0027135632714941653,
+     1.0
+    ]
+   ],
+   "lens_k": -0.0882,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": 0.0198,
+   "inliers": 10,
+   "total_points": 10,
+   "median_error_in": 1.1216124741504652,
+   "max_error_in": 1.943822637021662,
+   "median_error_px": 2.3852610596615658,
+   "max_error_px": 6.043258526763847,
+   "point_errors_in": [
+    1.133,
+    1.243,
+    1.156,
+    1.944,
+    0.601,
+    0.121,
+    0.651,
+    1.286,
+    0.611,
+    1.11
+   ],
+   "point_errors_px": [
+    1.81,
+    2.1,
+    3.79,
+    6.04,
+    2.96,
+    0.63,
+    2.62,
+    2.9,
+    1.67,
+    2.15
+   ],
+   "overlay_band": [
+    600,
+    720
+   ],
+   "events": [
+    "USMIWMM2"
+   ]
+  },
+  {
+   "hive_check": {
+    "points": [
+     {
+      "label": "beam_1",
+      "xyz_in": [
+       -10.111,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       662.0,
+       125.0
+      ],
+      "projected": [
+       662.3,
+       133.3
+      ],
+      "err_px": 8.3,
+      "err_in_height": 1.55
+     },
+     {
+      "label": "beam_2",
+      "xyz_in": [
+       -1.543,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       709.0,
+       123.0
+      ],
+      "projected": [
+       709.3,
+       131.6
+      ],
+      "err_px": 8.7,
+      "err_in_height": 1.61
+     },
+     {
+      "label": "beam_3",
+      "xyz_in": [
+       11.169,
+       -0.75,
+       41.1
+      ],
+      "img": [
+       779.0,
+       122.0
+      ],
+      "projected": [
+       779.2,
+       129.6
+      ],
+      "err_px": 7.6,
+      "err_in_height": 1.42
+     }
+    ],
+    "max_err_px": 8.7,
+    "max_err_in_height": 1.61,
+    "note": "axle (HIVE pivot) or crossbar top edge (beam_*) clicked against the floor-only camera; not used in the fit"
+   },
+   "walls": [
+    {
+     "img": [
+      557.0,
+      231.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_1"
+    },
+    {
+     "img": [
+      741.0,
+      226.0
+     ],
+     "wall": "wall_far",
+     "label": "wall_far_2"
+    },
+    {
+     "img": [
+      243.0,
+      542.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_1"
+    },
+    {
+     "img": [
+      308.0,
+      436.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_2"
+    },
+    {
+     "img": [
+      368.0,
+      338.0
+     ],
+     "wall": "wall_left",
+     "label": "wall_left_3"
+    },
+    {
+     "img": [
+      1231.0,
+      514.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_1"
+    },
+    {
+     "img": [
+      1102.0,
+      354.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_2"
+    },
+    {
+     "img": [
+      1059.0,
+      301.0
+     ],
+     "wall": "wall_right",
+     "label": "wall_right_3"
+    }
+   ],
+   "name": "USWABAM2_2026-11-21_main",
+   "day": "2026-11-21",
+   "view": "main",
+   "plate": "ref_plates/USWABAM2_2026-11-21_main.png",
+   "source": "marked",
+   "marked_by": "allen",
+   "marked_date": "2026-12-04",
+   "plate_source": "median plate of USWABAM2-Q001.mp4 (prepare_refs, run_match.make_plate_from_clip)",
+   "image_size": [
+    1280,
+    720
+   ],
+   "points": [
+    {
+     "img": [
+      433.0,
+      237.0
+     ],
+     "field": [
+      -72.0,
+      72.0
+     ],
+     "label": "far_L"
+    },
+    {
+     "img": [
+      991.0,
+      220.0
+     ],
+     "field": [
+      72.0,
+      72.0
+     ],
+     "label": "far_R"
+    },
+    {
+     "img": [
+      601.0,
+      306.0
+     ],
+     "field": [
+      -24.73,
+      19.475
+     ],
+     "label": "hive_fL"
+    },
+    {
+     "img": [
+      838.0,
+      300.0
+     ],
+     "field": [
+      24.73,
+      19.475
+     ],
+     "label": "hive_fR"
+    },
+    {
+     "img": [
+      586.0,
+      385.0
+     ],
+     "field": [
+      -24.73,
+      -19.475
+     ],
+     "label": "hive_nL"
+    },
+    {
+     "img": [
+      866.0,
+      378.0
+     ],
+     "field": [
+      24.73,
+      -19.475
+     ],
+     "label": "hive_nR"
+    },
+    {
+     "img": [
+      726.0,
+      458.0
+     ],
+     "field": [
+      0.0,
+      -48.0
+     ],
+     "label": "0_m48"
+    },
+    {
+     "img": [
+      1068.0,
+      383.0
+     ],
+     "field": [
+      61.0,
+      -24.5
+     ],
+     "label": "lz_R_far"
+    },
+    {
+     "img": [
+      1108.0,
+      441.0
+     ],
+     "field": [
+      61.0,
+      -47.5
+     ],
+     "label": "lz_R_near"
+    },
+    {
+     "img": [
+      459.0,
+      266.0
+     ],
+     "field": [
+      -61.0,
+      47.5
+     ],
+     "label": "lz_L_far"
+    },
+    {
+     "img": [
+      443.0,
+      300.0
+     ],
+     "field": [
+      -61.0,
+      24.5
+     ],
+     "label": "lz_L_near"
+    },
+    {
+     "img": [
+      904.0,
+      225.0
+     ],
+     "field": [
+      49.0,
+      70.0
+     ],
+     "label": "garden_far"
+    },
+    {
+     "img": [
+      399.0,
+      534.0
+     ],
+     "field": [
+      -49.0,
+      -70.0
+     ],
+     "label": "garden_near"
+    }
+   ],
+   "wall_errors_px": [
+    -1.17,
+    -0.24,
+    -1.08,
+    -0.52,
+    -1.4,
+    1.37,
+    -0.82,
+    -0.43
+   ],
+   "H": [
+    [
+     0.8744281901255325,
+     -0.07440948421228835,
+     -605.5779638772126
+    ],
+    [
+     -0.05745688973104807,
+     -2.254837686885618,
+     801.865798225197
+    ],
+    [
+     0.0005365469211305729,
+     0.009251346933423393,
+     1.0
+    ]
+   ],
+   "lens_k": -0.083,
+   "aspect": 1.0,
+   "centre_y": 360.0,
+   "lens_k_sd": 0.0192,
+   "inliers": 13,
+   "total_points": 13,
+   "median_error_in": 0.9174908633452843,
+   "max_error_in": 1.054779744790483,
+   "median_error_px": 2.738643634399721,
+   "max_error_px": 5.37896652860001,
+   "point_errors_in": [
+    0.357,
+    0.917,
+    0.822,
+    1.033,
+    1.055,
+    1.004,
+    0.984,
+    0.218,
+    0.985,
+    0.521,
+    0.979,
+    0.371,
+    0.4
+   ],
+   "point_errors_px": [
+    1.1,
+    1.67,
+    1.47,
+    3.21,
+    3.05,
+    4.27,
+    5.38,
+    1.23,
+    3.13,
+    1.05,
+    3.61,
+    1.3,
+    2.74
+   ],
+   "overlay_band": [
+    600,
+    720
+   ],
+   "events": [
+    "USWABAM2"
+   ]
+  }
+ ]
+}
