@@ -49,3 +49,12 @@ Name: "beekeeper" (Allen, 2026-12-09), renamed from the working name "fieldglass
 - GitHub `allen546/beekeeper`, public, one fresh first commit; the full local history is on the local branch `private-history-2026-12-09` (not pushed). Machine details moved to `CLAUDE.local.md` (gitignored); runbook uses `$RECEIVER_SSH` / `$RECEIVER_HOST`. Frozen `data/` and `tests/data` keep their old local paths (changing them breaks the freeze hashes).
 - Robot detector on Hugging Face `allen546/beekeeper-robot-detector` (public, AGPL-3.0, model card), commit `47e6b22c`; SHA-256 checked after upload and after a download through the pinned link. `beekeeper weights` fetches it and lets Ultralytics fetch `yolo11n.pt` (its HF copy `Ultralytics/YOLO11` has our SHA-256).
 - Stats dataset: NOT published. Building it found that tracks-derived LEAVE/PARK agree with FTCScout in only 71–82 % (`docs/measurements/2026-12-09-leave-park-282.md`). Release waits for Allen. Builder: `scripts/build_stats_table.py`; card draft not written.
+
+## Plan for the first live run (Allen, 2026-12-09)
+
+Bugs are fixed during the first live run, Shanghai CNSHQ3/4, Dec 12–13, not held back before it. Known items to work on there:
+
+1. Tracks-derived LEAVE/PARK: 71–82 % agreement with FTCScout over 282 matches; parks are mostly missed (`docs/measurements/2026-12-09-leave-park-282.md`). Start with 3 random TELEOP PARK disagreements by eye. Until fixed, FTCScout's values are the output.
+2. Early-match live delay (about 11 s in 0–20 s, 2–5 s in 20–40 s) while the registration is pending.
+3. Match start method `auto_end` instead of `leave_2:30` in smoke runs 3 and 4 (cause not checked).
+4. Stats dataset release waits for item 1.
